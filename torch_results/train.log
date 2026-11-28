@@ -1,0 +1,14 @@
+Layer 1 : 363/768
+Initial per-domain test: [{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.07119254767894745}, {'correct': 23, 'n': 32, 'accuracy': 0.71875, 'loss': 0.9911260008811951}]
+Domain 0 epoch 1: mean loss 0.27090441
+Domain 0 epoch 2: mean loss 0.26354530
+Domain 0 epoch 3: mean loss 0.25489812
+Domain 0 epoch 4: mean loss 0.25127512
+Layer 1 : 387/768
+Domain 0: protected 363 -> 387; elapsed 4.07s; test=[{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.06821223348379135}, {'correct': 23, 'n': 32, 'accuracy': 0.71875, 'loss': 0.9912203550338745}]
+Domain 1 epoch 1: mean loss 0.95668820
+Domain 1 epoch 2: mean loss 0.95232444
+Domain 1 epoch 3: mean loss 0.94605203
+Domain 1 epoch 4: mean loss 0.94303596
+Layer 1 : 395/768
+Domain 1: protected 387 -> 395; elapsed 0.60s; test=[{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.06818758696317673}, {'correct': 24, 'n': 32, 'accuracy': 0.75, 'loss': 0.9788845181465149}]

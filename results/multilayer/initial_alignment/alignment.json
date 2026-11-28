@@ -1,0 +1,155 @@
+{
+  "passed": false,
+  "logit_tolerance": 0.005,
+  "loss_tolerance": 0.0005,
+  "dataset_widths": [
+    4,
+    4
+  ],
+  "stages": {
+    "initial_logits": [
+      {
+        "n": 16,
+        "torch_correct": 13,
+        "jittor_correct": 13,
+        "agree": 16,
+        "max_abs": 2.288818359375e-05
+      },
+      {
+        "n": 16,
+        "torch_correct": 11,
+        "jittor_correct": 11,
+        "agree": 16,
+        "max_abs": 3.814697265625e-05
+      }
+    ],
+    "task0_logits": [
+      {
+        "n": 16,
+        "torch_correct": 16,
+        "jittor_correct": 16,
+        "agree": 16,
+        "max_abs": 0.0053920745849609375
+      },
+      {
+        "n": 16,
+        "torch_correct": 11,
+        "jittor_correct": 11,
+        "agree": 16,
+        "max_abs": 0.0035762786865234375
+      }
+    ],
+    "task1_logits": [
+      {
+        "n": 16,
+        "torch_correct": 16,
+        "jittor_correct": 16,
+        "agree": 16,
+        "max_abs": 0.0071811676025390625
+      },
+      {
+        "n": 16,
+        "torch_correct": 15,
+        "jittor_correct": 15,
+        "agree": 16,
+        "max_abs": 0.0060482025146484375
+      }
+    ],
+    "reload": [
+      {
+        "n": 16,
+        "torch_correct": 16,
+        "jittor_correct": 16,
+        "agree": 16,
+        "max_abs": 0.00717926025390625
+      },
+      {
+        "n": 16,
+        "torch_correct": 15,
+        "jittor_correct": 15,
+        "agree": 16,
+        "max_abs": 0.006053924560546875
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "framework": "torch",
+      "domain": 0,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.0036918637342751026,
+      "largest": 0.0050646960735321045
+    },
+    {
+      "framework": "jittor",
+      "domain": 0,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.003691769437864423,
+      "largest": 0.005064080934971571
+    },
+    {
+      "framework": "torch",
+      "domain": 1,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.0026989716570824385,
+      "largest": 0.004951828625053167
+    },
+    {
+      "framework": "jittor",
+      "domain": 1,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.0027018338441848755,
+      "largest": 0.00495094433426857
+    }
+  ],
+  "losses": [
+    {
+      "task": 0,
+      "steps": 4,
+      "max_abs": 4.963204264640808e-05
+    },
+    {
+      "task": 1,
+      "steps": 4,
+      "max_abs": 0.0009095668792724609
+    }
+  ],
+  "subspace_ranks": [
+    {
+      "task": 0,
+      "stage": "rank_before",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 0,
+      "stage": "rank_after",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 1,
+      "stage": "rank_before",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 1,
+      "stage": "rank_after",
+      "equal": 94,
+      "total": 96,
+      "max_difference": 1
+    }
+  ],
+  "reload_max_abs": {
+    "torch": 0,
+    "jittor": 1.33514404296875e-05
+  }
+}

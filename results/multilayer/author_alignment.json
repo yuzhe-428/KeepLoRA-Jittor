@@ -1,0 +1,66 @@
+{
+  "exact": {
+    "initial_logits": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task0_logits": {
+      "max_abs": 0.011053085327148438,
+      "mean_abs": 0.0032652318477630615,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task1_logits": {
+      "max_abs": 0.010589599609375,
+      "mean_abs": 0.004510179162025452,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task0_losses": {
+      "max_abs": 4.4150277972221375e-05,
+      "updates": 4
+    },
+    "task1_losses": {
+      "max_abs": 0.0012226700782775879,
+      "updates": 4
+    }
+  },
+  "exact_stable": {
+    "initial_logits": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task0_logits": {
+      "max_abs": 0.0228271484375,
+      "mean_abs": 0.005079492926597595,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task1_logits": {
+      "max_abs": 0.07637786865234375,
+      "mean_abs": 0.01303352415561676,
+      "prediction_agreement": 32,
+      "n": 32
+    },
+    "task0_losses": {
+      "max_abs": 0.000234091654419899,
+      "updates": 4
+    },
+    "task1_losses": {
+      "max_abs": 0.008282870054244995,
+      "updates": 4
+    }
+  },
+  "upstream_solver": {
+    "function": "torch.svd_lowrank",
+    "q": 64,
+    "niter": 4,
+    "rank": 16,
+    "seed": 42,
+    "threads": 2
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "samples_sha256": "84a67d5b167d04d9982fe4f587a710ebb5904b796ac3491b919cd7cccf137460",
+  "elapsed_seconds": 941.7313873429998,
+  "train": 1760,
+  "test": 1760,
+  "prompts": 110
+}

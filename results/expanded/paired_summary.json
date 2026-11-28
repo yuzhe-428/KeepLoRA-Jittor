@@ -1,0 +1,367 @@
+{
+  "reference_backend": "torch",
+  "stages": [
+    "initial",
+    "after_photos",
+    "after_digits",
+    "checkpoint_reload"
+  ],
+  "by_run": {
+    "torch-pretrained": {
+      "stages": [
+        [
+          {
+            "correct": 1099,
+            "n": 1600,
+            "accuracy": 0.686875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1138,
+            "n": 1600,
+            "accuracy": 0.71125
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ],
+        [
+          {
+            "correct": 1138,
+            "n": 1600,
+            "accuracy": 0.71125
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ]
+      ],
+      "old_lost": 1,
+      "old_gained": 0,
+      "old_net_lost": 1,
+      "old_forgetting_pp": 0.06249999999999867
+    },
+    "torch-history": {
+      "stages": [
+        [
+          {
+            "correct": 1099,
+            "n": 1600,
+            "accuracy": 0.686875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ]
+      ],
+      "old_lost": 0,
+      "old_gained": 0,
+      "old_net_lost": 0,
+      "old_forgetting_pp": 0.0
+    },
+    "jittor-pretrained": {
+      "stages": [
+        [
+          {
+            "correct": 1099,
+            "n": 1600,
+            "accuracy": 0.686875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1138,
+            "n": 1600,
+            "accuracy": 0.71125
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ],
+        [
+          {
+            "correct": 1138,
+            "n": 1600,
+            "accuracy": 0.71125
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ]
+      ],
+      "old_lost": 1,
+      "old_gained": 0,
+      "old_net_lost": 1,
+      "old_forgetting_pp": 0.06249999999999867
+    },
+    "jittor-history": {
+      "stages": [
+        [
+          {
+            "correct": 1099,
+            "n": 1600,
+            "accuracy": 0.686875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 92,
+            "n": 160,
+            "accuracy": 0.575
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ],
+        [
+          {
+            "correct": 1139,
+            "n": 1600,
+            "accuracy": 0.711875
+          },
+          {
+            "correct": 102,
+            "n": 160,
+            "accuracy": 0.6375
+          }
+        ]
+      ],
+      "old_lost": 0,
+      "old_gained": 0,
+      "old_net_lost": 0,
+      "old_forgetting_pp": 0.0
+    }
+  },
+  "history_vs_pretrained": {
+    "torch": {
+      "0": {
+        "n": 1600,
+        "only_history_correct": 1,
+        "only_pretrained_correct": 0,
+        "net_correct": 1,
+        "pp": 0.0625,
+        "predictions_changed": 2
+      },
+      "1": {
+        "n": 160,
+        "only_history_correct": 0,
+        "only_pretrained_correct": 0,
+        "net_correct": 0,
+        "pp": 0.0,
+        "predictions_changed": 0
+      }
+    },
+    "jittor": {
+      "0": {
+        "n": 1600,
+        "only_history_correct": 1,
+        "only_pretrained_correct": 0,
+        "net_correct": 1,
+        "pp": 0.0625,
+        "predictions_changed": 2
+      },
+      "1": {
+        "n": 160,
+        "only_history_correct": 0,
+        "only_pretrained_correct": 0,
+        "net_correct": 0,
+        "pp": 0.0,
+        "predictions_changed": 0
+      }
+    }
+  },
+  "between_frameworks": {
+    "pretrained": {
+      "initial_logits": {
+        "max_abs": 6.29425048828125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task0_logits": {
+        "max_abs": 6.866455078125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task1_logits": {
+        "max_abs": 8.392333984375e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "reload": {
+        "max_abs": 8.392333984375e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task0_losses": {
+        "max_abs": 4.5299530029296875e-06,
+        "shape": [
+          400
+        ]
+      },
+      "task1_losses": {
+        "max_abs": 2.7418136596679688e-06,
+        "shape": [
+          40
+        ]
+      }
+    },
+    "history": {
+      "initial_logits": {
+        "max_abs": 6.29425048828125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task0_logits": {
+        "max_abs": 6.866455078125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task1_logits": {
+        "max_abs": 6.866455078125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "reload": {
+        "max_abs": 6.866455078125e-05,
+        "shape": [
+          1760,
+          110
+        ],
+        "agree": 1760
+      },
+      "task0_losses": {
+        "max_abs": 4.5299530029296875e-06,
+        "shape": [
+          400
+        ]
+      },
+      "task1_losses": {
+        "max_abs": 2.5033950805664062e-06,
+        "shape": [
+          40
+        ]
+      }
+    }
+  }
+}

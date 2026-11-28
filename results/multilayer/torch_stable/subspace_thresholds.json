@@ -1,0 +1,62 @@
+[
+  {
+    "task": 0,
+    "key": "vis.7.k",
+    "rank_before": 286,
+    "rank_after": 582,
+    "original_svd_energy": 1.082445740699768,
+    "float64_energy": 1.0824456033001362,
+    "frac_at_rank_minus_one": 0.9899898767471313,
+    "frac_at_rank": 0.9901110529899597
+  },
+  {
+    "task": 0,
+    "key": "vis.9.k",
+    "rank_before": 310,
+    "rank_after": 588,
+    "original_svd_energy": 1.5787955522537231,
+    "float64_energy": 1.5787954649776075,
+    "frac_at_rank_minus_one": 0.989946722984314,
+    "frac_at_rank": 0.9900722503662109
+  },
+  {
+    "task": 0,
+    "key": "vis.10.k",
+    "rank_before": 328,
+    "rank_after": 590,
+    "original_svd_energy": 2.001607894897461,
+    "float64_energy": 2.001607625624224,
+    "frac_at_rank_minus_one": 0.9899864792823792,
+    "frac_at_rank": 0.9901112914085388
+  },
+  {
+    "task": 1,
+    "key": "vis.7.k",
+    "rank_before": 582,
+    "rank_after": 627,
+    "original_svd_energy": 1.3816466331481934,
+    "float64_energy": 1.3816460959841712,
+    "frac_at_rank_minus_one": 0.9897716641426086,
+    "frac_at_rank": 0.9900020360946655
+  },
+  {
+    "task": 1,
+    "key": "vis.9.k",
+    "rank_before": 588,
+    "rank_after": 641,
+    "original_svd_energy": 1.9898043870925903,
+    "float64_energy": 1.9898042497876394,
+    "frac_at_rank_minus_one": 0.9897761940956116,
+    "frac_at_rank": 0.9900016784667969
+  },
+  {
+    "task": 1,
+    "key": "vis.10.k",
+    "rank_before": 590,
+    "rank_after": 652,
+    "original_svd_energy": 2.274827718734741,
+    "float64_energy": 2.2748280387838773,
+    "frac_at_rank_minus_one": 0.9897936582565308,
+    "frac_at_rank": 0.9900038242340088
+  }
+]

@@ -1,0 +1,143 @@
+{
+  "limits": {
+    "grad": 0.0002,
+    "residual": 0.0002,
+    "init_delta": 0.0002,
+    "losses": 0.0005,
+    "weight": 0.0002,
+    "logits": 0.005
+  },
+  "stages": [
+    {
+      "stage": 0,
+      "domains": [
+        {
+          "domain": 0,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 32,
+          "jittor_correct": 32
+        },
+        {
+          "domain": 1,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 23,
+          "jittor_correct": 23
+        }
+      ],
+      "logits_max_abs": 2.6702880859375e-05
+    },
+    {
+      "stage": 1,
+      "domains": [
+        {
+          "domain": 0,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 32,
+          "jittor_correct": 32
+        },
+        {
+          "domain": 1,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 23,
+          "jittor_correct": 23
+        }
+      ],
+      "logits_max_abs": 2.86102294921875e-05
+    },
+    {
+      "stage": 2,
+      "domains": [
+        {
+          "domain": 0,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 32,
+          "jittor_correct": 32
+        },
+        {
+          "domain": 1,
+          "n": 32,
+          "agree": 32,
+          "torch_correct": 24,
+          "jittor_correct": 24
+        }
+      ],
+      "logits_max_abs": 2.6702880859375e-05
+    }
+  ],
+  "checks": {
+    "task0_grad": {
+      "max_abs": 1.5529803931713104e-07,
+      "pass": true
+    },
+    "task0_residual": {
+      "max_abs": 1.3969838619232178e-07,
+      "pass": true
+    },
+    "task0_init_delta": {
+      "max_abs": 8.818460628390312e-09,
+      "pass": true
+    },
+    "task0_losses": {
+      "max_abs": 2.0712614059448242e-06,
+      "pass": true
+    },
+    "task0_weight": {
+      "max_abs": 4.470348358154297e-08,
+      "pass": true
+    },
+    "task0_logits": {
+      "max_abs": 2.86102294921875e-05,
+      "pass": true
+    },
+    "task0_rank_before": {
+      "torch": 363,
+      "jittor": 363,
+      "pass": true
+    },
+    "task0_rank_after": {
+      "torch": 387,
+      "jittor": 387,
+      "pass": true
+    },
+    "task1_grad": {
+      "max_abs": 3.948807716369629e-07,
+      "pass": true
+    },
+    "task1_residual": {
+      "max_abs": 1.9231811165809631e-07,
+      "pass": true
+    },
+    "task1_init_delta": {
+      "max_abs": 1.1961674317717552e-08,
+      "pass": true
+    },
+    "task1_losses": {
+      "max_abs": 2.86102294921875e-06,
+      "pass": true
+    },
+    "task1_weight": {
+      "max_abs": 4.470348358154297e-08,
+      "pass": true
+    },
+    "task1_logits": {
+      "max_abs": 2.6702880859375e-05,
+      "pass": true
+    },
+    "task1_rank_before": {
+      "torch": 387,
+      "jittor": 387,
+      "pass": true
+    },
+    "task1_rank_after": {
+      "torch": 395,
+      "jittor": 395,
+      "pass": true
+    }
+  },
+  "passed": true
+}

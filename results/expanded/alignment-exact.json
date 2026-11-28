@@ -1,0 +1,413 @@
+{
+  "reference": "torch-exact",
+  "pixel_rows": 1760,
+  "conditions": {
+    "pretrained": {
+      "protected_ranks": {
+        "torch": [
+          [
+            363,
+            363
+          ],
+          [
+            363,
+            363
+          ]
+        ],
+        "jittor": [
+          [
+            363,
+            363
+          ],
+          [
+            363,
+            363
+          ]
+        ]
+      },
+      "measures": {
+        "task0_grad": {
+          "max_abs": 1.541338860988617e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_residual": {
+          "max_abs": 8.568167686462402e-08,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_init_delta": {
+          "max_abs": 5.413312464952469e-09,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_weight": {
+          "max_abs": 5.774199962615967e-08,
+          "limit": 0.0003,
+          "passed": true
+        },
+        "task0_losses": {
+          "max_abs": 4.410743713378906e-06,
+          "limit": 0.002,
+          "passed": true
+        },
+        "task0_logits": {
+          "max_abs": 6.4849853515625e-05,
+          "limit": 0.02,
+          "passed": true
+        },
+        "task1_grad": {
+          "max_abs": 4.628673195838928e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_residual": {
+          "max_abs": 2.766028046607971e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_init_delta": {
+          "max_abs": 1.7695128917694092e-08,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_weight": {
+          "max_abs": 5.774199962615967e-08,
+          "limit": 0.0003,
+          "passed": true
+        },
+        "task1_losses": {
+          "max_abs": 2.6226043701171875e-06,
+          "limit": 0.002,
+          "passed": true
+        },
+        "task1_logits": {
+          "max_abs": 8.392333984375e-05,
+          "limit": 0.02,
+          "passed": true
+        }
+      },
+      "stages": [
+        {
+          "stage": "initial_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1099,
+              "jittor_correct": 1099
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 92,
+              "jittor_correct": 92
+            }
+          ]
+        },
+        {
+          "stage": "task0_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1139,
+              "jittor_correct": 1139
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 92,
+              "jittor_correct": 92
+            }
+          ]
+        },
+        {
+          "stage": "task1_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1138,
+              "jittor_correct": 1138
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 102,
+              "jittor_correct": 102
+            }
+          ]
+        },
+        {
+          "stage": "reloaded",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1138,
+              "jittor_correct": 1138
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 102,
+              "jittor_correct": 102
+            }
+          ]
+        }
+      ],
+      "reloaded_max_abs": {
+        "torch-exact-pretrained": 0.0,
+        "jittor-pretrained": 0.0
+      },
+      "passed": true
+    },
+    "history": {
+      "protected_ranks": {
+        "torch": [
+          [
+            363,
+            365
+          ],
+          [
+            365,
+            369
+          ]
+        ],
+        "jittor": [
+          [
+            363,
+            365
+          ],
+          [
+            365,
+            369
+          ]
+        ]
+      },
+      "measures": {
+        "task0_grad": {
+          "max_abs": 1.541338860988617e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_residual": {
+          "max_abs": 8.568167686462402e-08,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_init_delta": {
+          "max_abs": 5.413312464952469e-09,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task0_weight": {
+          "max_abs": 5.774199962615967e-08,
+          "limit": 0.0003,
+          "passed": true
+        },
+        "task0_losses": {
+          "max_abs": 4.410743713378906e-06,
+          "limit": 0.002,
+          "passed": true
+        },
+        "task0_logits": {
+          "max_abs": 6.4849853515625e-05,
+          "limit": 0.02,
+          "passed": true
+        },
+        "task1_grad": {
+          "max_abs": 4.628673195838928e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_residual": {
+          "max_abs": 2.584420144557953e-07,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_init_delta": {
+          "max_abs": 1.6327248886227608e-08,
+          "limit": 0.0002,
+          "passed": true
+        },
+        "task1_weight": {
+          "max_abs": 5.681067705154419e-08,
+          "limit": 0.0003,
+          "passed": true
+        },
+        "task1_losses": {
+          "max_abs": 2.2649765014648438e-06,
+          "limit": 0.002,
+          "passed": true
+        },
+        "task1_logits": {
+          "max_abs": 6.866455078125e-05,
+          "limit": 0.02,
+          "passed": true
+        }
+      },
+      "stages": [
+        {
+          "stage": "initial_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1099,
+              "jittor_correct": 1099
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 92,
+              "jittor_correct": 92
+            }
+          ]
+        },
+        {
+          "stage": "task0_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1139,
+              "jittor_correct": 1139
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 92,
+              "jittor_correct": 92
+            }
+          ]
+        },
+        {
+          "stage": "task1_logits",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1139,
+              "jittor_correct": 1139
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 102,
+              "jittor_correct": 102
+            }
+          ]
+        },
+        {
+          "stage": "reloaded",
+          "domains": [
+            {
+              "domain": 0,
+              "n": 1600,
+              "agree": 1600,
+              "torch_correct": 1139,
+              "jittor_correct": 1139
+            },
+            {
+              "domain": 1,
+              "n": 160,
+              "agree": 160,
+              "torch_correct": 102,
+              "jittor_correct": 102
+            }
+          ]
+        }
+      ],
+      "reloaded_max_abs": {
+        "torch-exact-history": 0.0,
+        "jittor-history": 0.0
+      },
+      "passed": true
+    }
+  },
+  "passed": true,
+  "frozen_features": {
+    "x_train": {
+      "max_abs": 3.555417060852051e-05,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "x_test": {
+      "max_abs": 1.8030405044555664e-05,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "res_train": {
+      "max_abs": 6.67572021484375e-06,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "res_test": {
+      "max_abs": 1.4781951904296875e-05,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "embedding_test": {
+      "max_abs": 2.592802047729492e-06,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "text_features": {
+      "max_abs": 4.76837158203125e-07,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "mem0": {
+      "max_abs": 5.9371814131736755e-09,
+      "limit": 1e-05,
+      "passed": true
+    },
+    "mem1": {
+      "max_abs": 8.352799341082573e-09,
+      "limit": 1e-05,
+      "passed": true
+    },
+    "y_train": {
+      "identical": true
+    },
+    "y_test": {
+      "identical": true
+    },
+    "task_train": {
+      "identical": true
+    },
+    "task_test": {
+      "identical": true
+    }
+  },
+  "first_task_same_protocol": {
+    "torch-exact": {
+      "initial_scores_max_abs": 0.0,
+      "task0_losses_max_abs": 0.0,
+      "task0_scores_max_abs": 0.0,
+      "task0_weights_max_abs": 0.0
+    },
+    "jittor": {
+      "initial_scores_max_abs": 0.0,
+      "task0_losses_max_abs": 0.0,
+      "task0_scores_max_abs": 0.0,
+      "task0_weights_max_abs": 0.0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test_indices": [
+    0,
+    1,
+    32,
+    33
+  ],
+  "class_prompts": 8,
+  "elapsed_seconds": 124.60578289100005,
+  "tolerance_max_abs": 0.002,
+  "image_embedding_max_abs": 5.774199962615967e-07,
+  "text_embedding_max_abs": 2.980232238769531e-07,
+  "cosine_matrix_max_abs": 2.384185791015625e-07,
+  "passed": true
+}

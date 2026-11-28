@@ -1,0 +1,76 @@
+{
+  "per_domain": [
+    {
+      "domain": 0,
+      "samples": 400,
+      "classes": 100,
+      "scores_compared": 40000,
+      "trained_correct": 285,
+      "merged_correct": 285,
+      "compact_correct": 285,
+      "merged_compact_same_predictions": 400,
+      "merged_trained_max_abs": 0.0,
+      "compact_trained_max_abs": 2.47955322265625e-05,
+      "merged_compact_max_abs": 2.47955322265625e-05
+    },
+    {
+      "domain": 1,
+      "samples": 40,
+      "classes": 10,
+      "scores_compared": 400,
+      "trained_correct": 34,
+      "merged_correct": 34,
+      "compact_correct": 34,
+      "merged_compact_same_predictions": 40,
+      "merged_trained_max_abs": 0.0,
+      "compact_trained_max_abs": 1.9073486328125e-05,
+      "merged_compact_max_abs": 1.9073486328125e-05
+    }
+  ],
+  "n": 440,
+  "stage_transitions": [
+    {
+      "trained_task": 0,
+      "tested_domain": 0,
+      "samples": 400,
+      "wrong_to_right": 41,
+      "right_to_wrong": 19,
+      "wrong_to_different_wrong": 38,
+      "correct_before": 263,
+      "correct_after": 285
+    },
+    {
+      "trained_task": 1,
+      "tested_domain": 0,
+      "samples": 400,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "wrong_to_different_wrong": 2,
+      "correct_before": 285,
+      "correct_after": 285
+    },
+    {
+      "trained_task": 0,
+      "tested_domain": 1,
+      "samples": 40,
+      "wrong_to_right": 3,
+      "right_to_wrong": 1,
+      "wrong_to_different_wrong": 6,
+      "correct_before": 24,
+      "correct_after": 26
+    },
+    {
+      "trained_task": 1,
+      "tested_domain": 1,
+      "samples": 40,
+      "wrong_to_right": 8,
+      "right_to_wrong": 0,
+      "wrong_to_different_wrong": 2,
+      "correct_before": 26,
+      "correct_after": 34
+    }
+  ],
+  "same_predictions": 440,
+  "valid_scores": 40400,
+  "merged_compact_max_abs": 2.47955322265625e-05
+}

@@ -1,0 +1,593 @@
+{
+  "original": "996a07495d979f29f384ab5b",
+  "reloaded": "044d7ecde3d4265d5d04bade",
+  "projections": 96,
+  "task1_original_and_reloaded_gradient_batches": [
+    5,
+    5
+  ],
+  "gradient_max_difference": 8.743006318923108e-15,
+  "gradient_max_relative_difference": 9.897024536555993e-15,
+  "maximum_svd_reconstruction_relative_error": 9.193739070630041e-15,
+  "gesvd_fallback_layers": [
+    "vis.6.v"
+  ],
+  "per_projection": {
+    "vis.0.q": {
+      "gradient_max_difference": 3.7470027081099033e-16,
+      "gradient_relative_difference": 4.517941906289003e-15,
+      "reconstruction_relative_error": 5.16551312031984e-15,
+      "driver": "gesdd"
+    },
+    "vis.0.k": {
+      "gradient_max_difference": 3.3219954564955856e-16,
+      "gradient_relative_difference": 3.0587984043129237e-15,
+      "reconstruction_relative_error": 6.2405823963840396e-15,
+      "driver": "gesdd"
+    },
+    "vis.0.v": {
+      "gradient_max_difference": 4.107825191113079e-15,
+      "gradient_relative_difference": 5.763326414571147e-15,
+      "reconstruction_relative_error": 7.529379985265456e-15,
+      "driver": "gesdd"
+    },
+    "vis.0.o": {
+      "gradient_max_difference": 2.3314683517128287e-15,
+      "gradient_relative_difference": 4.948747204464e-15,
+      "reconstruction_relative_error": 2.4323708786450706e-15,
+      "driver": "gesdd"
+    },
+    "vis.1.q": {
+      "gradient_max_difference": 1.1622647289044608e-16,
+      "gradient_relative_difference": 4.415038406049457e-15,
+      "reconstruction_relative_error": 4.735952911504131e-15,
+      "driver": "gesdd"
+    },
+    "vis.1.k": {
+      "gradient_max_difference": 1.726049858596923e-16,
+      "gradient_relative_difference": 2.7123176262284504e-15,
+      "reconstruction_relative_error": 2.3008555524283968e-15,
+      "driver": "gesdd"
+    },
+    "vis.1.v": {
+      "gradient_max_difference": 5.218048215738236e-15,
+      "gradient_relative_difference": 4.351939894600412e-15,
+      "reconstruction_relative_error": 4.6476295330095685e-15,
+      "driver": "gesdd"
+    },
+    "vis.1.o": {
+      "gradient_max_difference": 8.743006318923108e-16,
+      "gradient_relative_difference": 3.738446474256267e-15,
+      "reconstruction_relative_error": 5.613005673980767e-15,
+      "driver": "gesdd"
+    },
+    "vis.2.q": {
+      "gradient_max_difference": 3.3566899260151217e-16,
+      "gradient_relative_difference": 6.7066682661351236e-15,
+      "reconstruction_relative_error": 2.6259087306841885e-15,
+      "driver": "gesdd"
+    },
+    "vis.2.k": {
+      "gradient_max_difference": 4.839878497975292e-16,
+      "gradient_relative_difference": 5.7792637088650596e-15,
+      "reconstruction_relative_error": 2.483447707101981e-15,
+      "driver": "gesdd"
+    },
+    "vis.2.v": {
+      "gradient_max_difference": 2.1094237467877974e-15,
+      "gradient_relative_difference": 3.225106519724864e-15,
+      "reconstruction_relative_error": 5.106042195948466e-15,
+      "driver": "gesdd"
+    },
+    "vis.2.o": {
+      "gradient_max_difference": 1.5543122344752192e-15,
+      "gradient_relative_difference": 2.1280947984558673e-15,
+      "reconstruction_relative_error": 3.750255956589483e-15,
+      "driver": "gesdd"
+    },
+    "vis.3.q": {
+      "gradient_max_difference": 1.0130785099704553e-15,
+      "gradient_relative_difference": 3.775260222863466e-15,
+      "reconstruction_relative_error": 2.2952372965545422e-15,
+      "driver": "gesdd"
+    },
+    "vis.3.k": {
+      "gradient_max_difference": 1.0130785099704553e-15,
+      "gradient_relative_difference": 3.922496857481516e-15,
+      "reconstruction_relative_error": 2.584162596155813e-15,
+      "driver": "gesdd"
+    },
+    "vis.3.v": {
+      "gradient_max_difference": 2.0539125955565396e-15,
+      "gradient_relative_difference": 3.3690435561247533e-15,
+      "reconstruction_relative_error": 2.8198388520169397e-15,
+      "driver": "gesdd"
+    },
+    "vis.3.o": {
+      "gradient_max_difference": 5.724587470723463e-16,
+      "gradient_relative_difference": 3.2459433486822463e-15,
+      "reconstruction_relative_error": 2.2711635071593586e-15,
+      "driver": "gesdd"
+    },
+    "vis.4.q": {
+      "gradient_max_difference": 6.661338147750939e-16,
+      "gradient_relative_difference": 5.119714204123059e-15,
+      "reconstruction_relative_error": 2.5297126550403638e-15,
+      "driver": "gesdd"
+    },
+    "vis.4.k": {
+      "gradient_max_difference": 5.551115123125783e-16,
+      "gradient_relative_difference": 3.732313533737662e-15,
+      "reconstruction_relative_error": 3.3581161763910932e-15,
+      "driver": "gesdd"
+    },
+    "vis.4.v": {
+      "gradient_max_difference": 1.339206523454095e-15,
+      "gradient_relative_difference": 2.6901295906774003e-15,
+      "reconstruction_relative_error": 4.08505769779073e-15,
+      "driver": "gesdd"
+    },
+    "vis.4.o": {
+      "gradient_max_difference": 7.546047120499111e-16,
+      "gradient_relative_difference": 2.7614693735999044e-15,
+      "reconstruction_relative_error": 3.15190270052249e-15,
+      "driver": "gesdd"
+    },
+    "vis.5.q": {
+      "gradient_max_difference": 3.191891195797325e-16,
+      "gradient_relative_difference": 3.223501816072626e-15,
+      "reconstruction_relative_error": 2.570463560926107e-15,
+      "driver": "gesdd"
+    },
+    "vis.5.k": {
+      "gradient_max_difference": 6.38378239159465e-16,
+      "gradient_relative_difference": 3.118689706767526e-15,
+      "reconstruction_relative_error": 2.2797895847990704e-15,
+      "driver": "gesdd"
+    },
+    "vis.5.v": {
+      "gradient_max_difference": 1.1518563880486e-15,
+      "gradient_relative_difference": 2.612779946370447e-15,
+      "reconstruction_relative_error": 4.072374726745553e-15,
+      "driver": "gesdd"
+    },
+    "vis.5.o": {
+      "gradient_max_difference": 4.822531263215524e-16,
+      "gradient_relative_difference": 2.813678064786409e-15,
+      "reconstruction_relative_error": 4.4947443286963736e-15,
+      "driver": "gesdd"
+    },
+    "vis.6.q": {
+      "gradient_max_difference": 3.677613769070831e-16,
+      "gradient_relative_difference": 2.925252309160557e-15,
+      "reconstruction_relative_error": 2.177942879201677e-15,
+      "driver": "gesdd"
+    },
+    "vis.6.k": {
+      "gradient_max_difference": 6.661338147750939e-16,
+      "gradient_relative_difference": 3.0524815577603458e-15,
+      "reconstruction_relative_error": 2.5558061493749306e-15,
+      "driver": "gesdd"
+    },
+    "vis.6.v": {
+      "gradient_max_difference": 1.6237011735142914e-15,
+      "gradient_relative_difference": 2.4713073580200037e-15,
+      "reconstruction_relative_error": 5.970881260303818e-15,
+      "driver": "gesvd"
+    },
+    "vis.6.o": {
+      "gradient_max_difference": 4.2327252813834093e-16,
+      "gradient_relative_difference": 2.700719400855083e-15,
+      "reconstruction_relative_error": 2.3838533147769757e-15,
+      "driver": "gesdd"
+    },
+    "vis.7.q": {
+      "gradient_max_difference": 5.655198531684391e-16,
+      "gradient_relative_difference": 2.6538172390302074e-15,
+      "reconstruction_relative_error": 6.533055606794457e-15,
+      "driver": "gesdd"
+    },
+    "vis.7.k": {
+      "gradient_max_difference": 6.730727086790012e-16,
+      "gradient_relative_difference": 2.497826751668205e-15,
+      "reconstruction_relative_error": 7.527644792346415e-15,
+      "driver": "gesdd"
+    },
+    "vis.7.v": {
+      "gradient_max_difference": 1.4155343563970746e-15,
+      "gradient_relative_difference": 2.685074006067855e-15,
+      "reconstruction_relative_error": 5.412207942994575e-15,
+      "driver": "gesdd"
+    },
+    "vis.7.o": {
+      "gradient_max_difference": 4.371503159461554e-16,
+      "gradient_relative_difference": 2.942842171149141e-15,
+      "reconstruction_relative_error": 2.3463766256898087e-15,
+      "driver": "gesdd"
+    },
+    "vis.8.q": {
+      "gradient_max_difference": 8.326672684688674e-16,
+      "gradient_relative_difference": 2.8541295997856903e-15,
+      "reconstruction_relative_error": 3.598700580651744e-15,
+      "driver": "gesdd"
+    },
+    "vis.8.k": {
+      "gradient_max_difference": 1.1934897514720433e-15,
+      "gradient_relative_difference": 2.98159997348988e-15,
+      "reconstruction_relative_error": 3.7624302741572455e-15,
+      "driver": "gesdd"
+    },
+    "vis.8.v": {
+      "gradient_max_difference": 8.326672684688674e-16,
+      "gradient_relative_difference": 3.414252594082472e-15,
+      "reconstruction_relative_error": 4.808598490766783e-15,
+      "driver": "gesdd"
+    },
+    "vis.8.o": {
+      "gradient_max_difference": 3.122502256758253e-16,
+      "gradient_relative_difference": 3.3683069393888906e-15,
+      "reconstruction_relative_error": 3.514047120949539e-15,
+      "driver": "gesdd"
+    },
+    "vis.9.q": {
+      "gradient_max_difference": 1.2212453270876722e-15,
+      "gradient_relative_difference": 2.2606923018411738e-15,
+      "reconstruction_relative_error": 2.2788577940763363e-15,
+      "driver": "gesdd"
+    },
+    "vis.9.k": {
+      "gradient_max_difference": 1.2351231148954867e-15,
+      "gradient_relative_difference": 1.976188665808661e-15,
+      "reconstruction_relative_error": 2.508811514797869e-15,
+      "driver": "gesdd"
+    },
+    "vis.9.v": {
+      "gradient_max_difference": 7.632783294297951e-16,
+      "gradient_relative_difference": 3.287489475287382e-15,
+      "reconstruction_relative_error": 5.445527766095083e-15,
+      "driver": "gesdd"
+    },
+    "vis.9.o": {
+      "gradient_max_difference": 2.949029909160572e-16,
+      "gradient_relative_difference": 3.5030600652276895e-15,
+      "reconstruction_relative_error": 2.2494995919789093e-15,
+      "driver": "gesdd"
+    },
+    "vis.10.q": {
+      "gradient_max_difference": 9.992007221626409e-16,
+      "gradient_relative_difference": 1.5553589616293294e-15,
+      "reconstruction_relative_error": 3.1090776446768996e-15,
+      "driver": "gesdd"
+    },
+    "vis.10.k": {
+      "gradient_max_difference": 1.6653345369377348e-15,
+      "gradient_relative_difference": 1.530948120594848e-15,
+      "reconstruction_relative_error": 2.502659398938385e-15,
+      "driver": "gesdd"
+    },
+    "vis.10.v": {
+      "gradient_max_difference": 6.730727086790012e-16,
+      "gradient_relative_difference": 3.3124486616147615e-15,
+      "reconstruction_relative_error": 5.449612115226738e-15,
+      "driver": "gesdd"
+    },
+    "vis.10.o": {
+      "gradient_max_difference": 4.440892098500626e-16,
+      "gradient_relative_difference": 3.1238540104155855e-15,
+      "reconstruction_relative_error": 2.977445771866307e-15,
+      "driver": "gesdd"
+    },
+    "vis.11.q": {
+      "gradient_max_difference": 3.552713678800501e-15,
+      "gradient_relative_difference": 1.1766206760000455e-15,
+      "reconstruction_relative_error": 8.996381912190832e-15,
+      "driver": "gesdd"
+    },
+    "vis.11.k": {
+      "gradient_max_difference": 4.884981308350689e-15,
+      "gradient_relative_difference": 1.2977162560221166e-15,
+      "reconstruction_relative_error": 2.9230195019574116e-15,
+      "driver": "gesdd"
+    },
+    "vis.11.v": {
+      "gradient_max_difference": 3.885780586188048e-15,
+      "gradient_relative_difference": 9.311882663470457e-15,
+      "reconstruction_relative_error": 2.6291676719525768e-15,
+      "driver": "gesdd"
+    },
+    "vis.11.o": {
+      "gradient_max_difference": 2.5673907444456745e-16,
+      "gradient_relative_difference": 7.343675154624768e-15,
+      "reconstruction_relative_error": 2.687903874349378e-15,
+      "driver": "gesdd"
+    },
+    "txt.0.q": {
+      "gradient_max_difference": 2.6229018956769323e-15,
+      "gradient_relative_difference": 7.910016495388699e-15,
+      "reconstruction_relative_error": 2.116108481384216e-15,
+      "driver": "gesdd"
+    },
+    "txt.0.k": {
+      "gradient_max_difference": 2.1094237467877974e-15,
+      "gradient_relative_difference": 7.604731758146291e-15,
+      "reconstruction_relative_error": 2.1905529710916832e-15,
+      "driver": "gesdd"
+    },
+    "txt.0.v": {
+      "gradient_max_difference": 8.743006318923108e-15,
+      "gradient_relative_difference": 6.840314255343037e-15,
+      "reconstruction_relative_error": 2.188670398676305e-15,
+      "driver": "gesdd"
+    },
+    "txt.0.o": {
+      "gradient_max_difference": 2.1788126858268697e-15,
+      "gradient_relative_difference": 6.3527170765672806e-15,
+      "reconstruction_relative_error": 2.826165487238167e-15,
+      "driver": "gesdd"
+    },
+    "txt.1.q": {
+      "gradient_max_difference": 5.620504062164855e-16,
+      "gradient_relative_difference": 6.0873656153136765e-15,
+      "reconstruction_relative_error": 1.8941204310841836e-15,
+      "driver": "gesdd"
+    },
+    "txt.1.k": {
+      "gradient_max_difference": 7.771561172376096e-16,
+      "gradient_relative_difference": 5.920212707303071e-15,
+      "reconstruction_relative_error": 1.8448645158680548e-15,
+      "driver": "gesdd"
+    },
+    "txt.1.v": {
+      "gradient_max_difference": 1.8457457784393227e-15,
+      "gradient_relative_difference": 7.549797420503273e-15,
+      "reconstruction_relative_error": 2.185650661520597e-15,
+      "driver": "gesdd"
+    },
+    "txt.1.o": {
+      "gradient_max_difference": 1.0581813203458523e-15,
+      "gradient_relative_difference": 7.195749154518678e-15,
+      "reconstruction_relative_error": 6.328706136386799e-15,
+      "driver": "gesdd"
+    },
+    "txt.2.q": {
+      "gradient_max_difference": 1.2212453270876722e-15,
+      "gradient_relative_difference": 7.254716371261214e-15,
+      "reconstruction_relative_error": 3.106526102056092e-15,
+      "driver": "gesdd"
+    },
+    "txt.2.k": {
+      "gradient_max_difference": 1.2281842209915794e-15,
+      "gradient_relative_difference": 7.616582420659068e-15,
+      "reconstruction_relative_error": 2.1431941627812558e-15,
+      "driver": "gesdd"
+    },
+    "txt.2.v": {
+      "gradient_max_difference": 1.9637069748057456e-15,
+      "gradient_relative_difference": 7.587398785832759e-15,
+      "reconstruction_relative_error": 2.726692460920892e-15,
+      "driver": "gesdd"
+    },
+    "txt.2.o": {
+      "gradient_max_difference": 1.1726730697603216e-15,
+      "gradient_relative_difference": 6.910536570156736e-15,
+      "reconstruction_relative_error": 4.320534646890854e-15,
+      "driver": "gesdd"
+    },
+    "txt.3.q": {
+      "gradient_max_difference": 1.817990202823694e-15,
+      "gradient_relative_difference": 6.943858791048668e-15,
+      "reconstruction_relative_error": 7.587809848830025e-15,
+      "driver": "gesdd"
+    },
+    "txt.3.k": {
+      "gradient_max_difference": 7.632783294297951e-16,
+      "gradient_relative_difference": 6.611407603804651e-15,
+      "reconstruction_relative_error": 4.545745808942189e-15,
+      "driver": "gesdd"
+    },
+    "txt.3.v": {
+      "gradient_max_difference": 1.1449174941446927e-15,
+      "gradient_relative_difference": 7.278282885646245e-15,
+      "reconstruction_relative_error": 3.7378209214054436e-15,
+      "driver": "gesdd"
+    },
+    "txt.3.o": {
+      "gradient_max_difference": 9.124645483638005e-16,
+      "gradient_relative_difference": 7.35420242813752e-15,
+      "reconstruction_relative_error": 2.2731945193028573e-15,
+      "driver": "gesdd"
+    },
+    "txt.4.q": {
+      "gradient_max_difference": 1.3739009929736312e-15,
+      "gradient_relative_difference": 8.35889382042047e-15,
+      "reconstruction_relative_error": 2.487171801123974e-15,
+      "driver": "gesdd"
+    },
+    "txt.4.k": {
+      "gradient_max_difference": 7.7021722333370235e-16,
+      "gradient_relative_difference": 8.170611631708965e-15,
+      "reconstruction_relative_error": 3.281942720302557e-15,
+      "driver": "gesdd"
+    },
+    "txt.4.v": {
+      "gradient_max_difference": 2.005340338229189e-15,
+      "gradient_relative_difference": 9.703425229780762e-15,
+      "reconstruction_relative_error": 3.4425283343747207e-15,
+      "driver": "gesdd"
+    },
+    "txt.4.o": {
+      "gradient_max_difference": 5.273559366969494e-16,
+      "gradient_relative_difference": 8.341689670919972e-15,
+      "reconstruction_relative_error": 4.657624682032138e-15,
+      "driver": "gesdd"
+    },
+    "txt.5.q": {
+      "gradient_max_difference": 2.1371793224034263e-15,
+      "gradient_relative_difference": 5.728005257871525e-15,
+      "reconstruction_relative_error": 2.7882153677146276e-15,
+      "driver": "gesdd"
+    },
+    "txt.5.k": {
+      "gradient_max_difference": 9.992007221626409e-16,
+      "gradient_relative_difference": 5.21121596644871e-15,
+      "reconstruction_relative_error": 5.2227723387715004e-15,
+      "driver": "gesdd"
+    },
+    "txt.5.v": {
+      "gradient_max_difference": 2.6506574712925612e-15,
+      "gradient_relative_difference": 9.881388871313028e-15,
+      "reconstruction_relative_error": 3.570199617042944e-15,
+      "driver": "gesdd"
+    },
+    "txt.5.o": {
+      "gradient_max_difference": 6.314393452555578e-16,
+      "gradient_relative_difference": 8.989121111924903e-15,
+      "reconstruction_relative_error": 6.303362214319001e-15,
+      "driver": "gesdd"
+    },
+    "txt.6.q": {
+      "gradient_max_difference": 7.303185833862358e-16,
+      "gradient_relative_difference": 6.047332597203201e-15,
+      "reconstruction_relative_error": 6.352707439666279e-15,
+      "driver": "gesdd"
+    },
+    "txt.6.k": {
+      "gradient_max_difference": 2.0469737016526324e-16,
+      "gradient_relative_difference": 5.133877399218367e-15,
+      "reconstruction_relative_error": 3.0831483890493444e-15,
+      "driver": "gesdd"
+    },
+    "txt.6.v": {
+      "gradient_max_difference": 6.591949208711867e-16,
+      "gradient_relative_difference": 4.731043254547562e-15,
+      "reconstruction_relative_error": 9.193739070630041e-15,
+      "driver": "gesdd"
+    },
+    "txt.6.o": {
+      "gradient_max_difference": 5.551115123125783e-16,
+      "gradient_relative_difference": 5.00859037627252e-15,
+      "reconstruction_relative_error": 2.8848005996974527e-15,
+      "driver": "gesdd"
+    },
+    "txt.7.q": {
+      "gradient_max_difference": 6.453171330633722e-16,
+      "gradient_relative_difference": 8.763745522412245e-15,
+      "reconstruction_relative_error": 3.89352020604851e-15,
+      "driver": "gesdd"
+    },
+    "txt.7.k": {
+      "gradient_max_difference": 3.677613769070831e-16,
+      "gradient_relative_difference": 8.90116833687737e-15,
+      "reconstruction_relative_error": 2.6451637471445644e-15,
+      "driver": "gesdd"
+    },
+    "txt.7.v": {
+      "gradient_max_difference": 1.033895191682177e-15,
+      "gradient_relative_difference": 6.362621654060622e-15,
+      "reconstruction_relative_error": 3.791705587481206e-15,
+      "driver": "gesdd"
+    },
+    "txt.7.o": {
+      "gradient_max_difference": 4.510281037539698e-16,
+      "gradient_relative_difference": 6.143305020751111e-15,
+      "reconstruction_relative_error": 3.2312469165924486e-15,
+      "driver": "gesdd"
+    },
+    "txt.8.q": {
+      "gradient_max_difference": 7.216449660063518e-16,
+      "gradient_relative_difference": 5.328397801283175e-15,
+      "reconstruction_relative_error": 3.849689911166595e-15,
+      "driver": "gesdd"
+    },
+    "txt.8.k": {
+      "gradient_max_difference": 1.1102230246251565e-15,
+      "gradient_relative_difference": 5.90022404893274e-15,
+      "reconstruction_relative_error": 4.748855465770814e-15,
+      "driver": "gesdd"
+    },
+    "txt.8.v": {
+      "gradient_max_difference": 4.649058915617843e-16,
+      "gradient_relative_difference": 4.698736004372003e-15,
+      "reconstruction_relative_error": 3.378954432914098e-15,
+      "driver": "gesdd"
+    },
+    "txt.8.o": {
+      "gradient_max_difference": 3.937822290467352e-16,
+      "gradient_relative_difference": 5.060211407909535e-15,
+      "reconstruction_relative_error": 2.0365533517971298e-15,
+      "driver": "gesdd"
+    },
+    "txt.9.q": {
+      "gradient_max_difference": 3.3306690738754696e-16,
+      "gradient_relative_difference": 3.4862113850721564e-15,
+      "reconstruction_relative_error": 3.9877034021140674e-15,
+      "driver": "gesdd"
+    },
+    "txt.9.k": {
+      "gradient_max_difference": 3.3306690738754696e-16,
+      "gradient_relative_difference": 3.764079286522882e-15,
+      "reconstruction_relative_error": 6.227736639880083e-15,
+      "driver": "gesdd"
+    },
+    "txt.9.v": {
+      "gradient_max_difference": 6.349087922075114e-16,
+      "gradient_relative_difference": 5.384002344284928e-15,
+      "reconstruction_relative_error": 7.250347181335432e-15,
+      "driver": "gesdd"
+    },
+    "txt.9.o": {
+      "gradient_max_difference": 3.1051550219984847e-16,
+      "gradient_relative_difference": 5.08981211783271e-15,
+      "reconstruction_relative_error": 4.735661013874897e-15,
+      "driver": "gesdd"
+    },
+    "txt.10.q": {
+      "gradient_max_difference": 7.216449660063518e-16,
+      "gradient_relative_difference": 3.9960327950338964e-15,
+      "reconstruction_relative_error": 2.1988442578165526e-15,
+      "driver": "gesdd"
+    },
+    "txt.10.k": {
+      "gradient_max_difference": 3.885780586188048e-16,
+      "gradient_relative_difference": 4.446138803773498e-15,
+      "reconstruction_relative_error": 4.022549615642497e-15,
+      "driver": "gesdd"
+    },
+    "txt.10.v": {
+      "gradient_max_difference": 4.996003610813204e-16,
+      "gradient_relative_difference": 4.122999756384725e-15,
+      "reconstruction_relative_error": 3.935969805745841e-15,
+      "driver": "gesdd"
+    },
+    "txt.10.o": {
+      "gradient_max_difference": 8.049116928532385e-16,
+      "gradient_relative_difference": 4.49815044461582e-15,
+      "reconstruction_relative_error": 3.580743471556705e-15,
+      "driver": "gesdd"
+    },
+    "txt.11.q": {
+      "gradient_max_difference": 1.5126788710517758e-15,
+      "gradient_relative_difference": 2.016154738255125e-15,
+      "reconstruction_relative_error": 5.6998565810174966e-15,
+      "driver": "gesdd"
+    },
+    "txt.11.k": {
+      "gradient_max_difference": 2.914335439641036e-15,
+      "gradient_relative_difference": 2.693624134463155e-15,
+      "reconstruction_relative_error": 2.381335401479001e-15,
+      "driver": "gesdd"
+    },
+    "txt.11.v": {
+      "gradient_max_difference": 1.0408340855860843e-15,
+      "gradient_relative_difference": 7.74434679523193e-15,
+      "reconstruction_relative_error": 2.368180111447455e-15,
+      "driver": "gesdd"
+    },
+    "txt.11.o": {
+      "gradient_max_difference": 1.2073675392798577e-15,
+      "gradient_relative_difference": 9.897024536555993e-15,
+      "reconstruction_relative_error": 2.6668536792607025e-15,
+      "driver": "gesdd"
+    }
+  }
+}

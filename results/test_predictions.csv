@@ -1,0 +1,65 @@
+dataset,test_row,true_class,torch_prediction,jittor_prediction,correct,max_abs_difference_8_scores
+CIFAR-100,4107,bear,bear,bear,1,1.52587890625e-05
+CIFAR-100,6709,baby,baby,baby,1,1.1444091796875e-05
+CIFAR-100,9200,apple,apple,apple,1,2.09808349609375e-05
+CIFAR-100,2512,apple,apple,apple,1,9.5367431640625e-06
+CIFAR-100,6805,baby,baby,baby,1,9.5367431640625e-06
+CIFAR-100,4420,baby,baby,baby,1,1.52587890625e-05
+CIFAR-100,596,bear,bear,bear,1,2.09808349609375e-05
+CIFAR-100,2858,bear,bear,bear,1,1.1444091796875e-05
+CIFAR-100,4459,aquarium fish,aquarium fish,aquarium fish,1,2.09808349609375e-05
+CIFAR-100,725,aquarium fish,aquarium fish,aquarium fish,1,1.9073486328125e-05
+CIFAR-100,2308,aquarium fish,aquarium fish,aquarium fish,1,1.52587890625e-05
+CIFAR-100,216,baby,baby,baby,1,1.1444091796875e-05
+CIFAR-100,7717,bear,bear,bear,1,1.9073486328125e-05
+CIFAR-100,4391,aquarium fish,aquarium fish,aquarium fish,1,1.1444091796875e-05
+CIFAR-100,7638,apple,apple,apple,1,1.1444091796875e-05
+CIFAR-100,4056,baby,baby,baby,1,1.33514404296875e-05
+CIFAR-100,4100,apple,apple,apple,1,1.1444091796875e-05
+CIFAR-100,2488,apple,apple,apple,1,1.9073486328125e-05
+CIFAR-100,5913,apple,apple,apple,1,1.33514404296875e-05
+CIFAR-100,8652,aquarium fish,aquarium fish,aquarium fish,1,1.1444091796875e-05
+CIFAR-100,3169,bear,bear,bear,1,1.1444091796875e-05
+CIFAR-100,2777,baby,baby,baby,1,1.52587890625e-05
+CIFAR-100,8001,aquarium fish,aquarium fish,aquarium fish,1,1.52587890625e-05
+CIFAR-100,6798,bear,bear,bear,1,1.71661376953125e-05
+CIFAR-100,6350,baby,baby,baby,1,9.5367431640625e-06
+CIFAR-100,6383,baby,baby,baby,1,2.288818359375e-05
+CIFAR-100,6922,apple,apple,apple,1,1.33514404296875e-05
+CIFAR-100,1746,bear,bear,bear,1,1.71661376953125e-05
+CIFAR-100,4340,apple,apple,apple,1,7.62939453125e-06
+CIFAR-100,7269,aquarium fish,aquarium fish,aquarium fish,1,9.5367431640625e-06
+CIFAR-100,1082,aquarium fish,aquarium fish,aquarium fish,1,1.71661376953125e-05
+CIFAR-100,1672,bear,bear,bear,1,1.1444091796875e-05
+MNIST,883,3 - three,0 - zero,0 - zero,0,2.288818359375e-05
+MNIST,3689,1 - one,1 - one,1 - one,1,1.33514404296875e-05
+MNIST,8306,1 - one,2 - two,2 - two,0,5.7220458984375e-06
+MNIST,9867,2 - two,2 - two,2 - two,1,2.86102294921875e-05
+MNIST,1098,3 - three,3 - three,3 - three,1,1.52587890625e-05
+MNIST,8430,3 - three,3 - three,3 - three,1,1.33514404296875e-05
+MNIST,8939,3 - three,3 - three,3 - three,1,1.33514404296875e-05
+MNIST,4597,1 - one,2 - two,2 - two,0,1.71661376953125e-05
+MNIST,8903,3 - three,3 - three,3 - three,1,1.52587890625e-05
+MNIST,3020,0 - zero,0 - zero,0 - zero,1,1.1444091796875e-05
+MNIST,1656,2 - two,2 - two,2 - two,1,1.9073486328125e-05
+MNIST,6760,0 - zero,0 - zero,0 - zero,1,9.5367431640625e-06
+MNIST,2139,3 - three,3 - three,3 - three,1,1.52587890625e-05
+MNIST,3417,0 - zero,0 - zero,0 - zero,1,1.52587890625e-05
+MNIST,2429,2 - two,2 - two,2 - two,1,1.52587890625e-05
+MNIST,8099,1 - one,2 - two,2 - two,0,1.1444091796875e-05
+MNIST,7470,3 - three,3 - three,3 - three,1,9.5367431640625e-06
+MNIST,2687,0 - zero,2 - two,2 - two,0,9.5367431640625e-06
+MNIST,5245,3 - three,3 - three,3 - three,1,1.1444091796875e-05
+MNIST,5217,2 - two,2 - two,2 - two,1,1.1444091796875e-05
+MNIST,5431,1 - one,2 - two,2 - two,0,1.33514404296875e-05
+MNIST,1459,2 - two,2 - two,2 - two,1,1.52587890625e-05
+MNIST,7440,0 - zero,0 - zero,0 - zero,1,1.1444091796875e-05
+MNIST,4985,2 - two,2 - two,2 - two,1,1.52587890625e-05
+MNIST,9304,2 - two,2 - two,2 - two,1,1.1444091796875e-05
+MNIST,9396,0 - zero,0 - zero,0 - zero,1,1.71661376953125e-05
+MNIST,7820,0 - zero,0 - zero,0 - zero,1,1.1444091796875e-05
+MNIST,1302,1 - one,1 - one,1 - one,1,1.52587890625e-05
+MNIST,7385,0 - zero,0 - zero,0 - zero,1,1.1444091796875e-05
+MNIST,8950,2 - two,2 - two,2 - two,1,1.33514404296875e-05
+MNIST,3097,1 - one,2 - two,2 - two,0,1.52587890625e-05
+MNIST,5499,1 - one,2 - two,2 - two,0,1.1444091796875e-05

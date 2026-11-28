@@ -1,0 +1,17 @@
+{
+  "n": 64,
+  "cached_vs_full_max_abs": 9.5367431640625e-06,
+  "domains": [
+    {
+      "n": 32,
+      "correct": 32,
+      "agree": 32
+    },
+    {
+      "n": 32,
+      "correct": 24,
+      "agree": 32
+    }
+  ],
+  "passed": true
+}

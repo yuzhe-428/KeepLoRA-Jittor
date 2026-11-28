@@ -1,0 +1,19 @@
+{
+  "n": 64,
+  "batch": 8,
+  "elapsed_seconds": 36.35627466699998,
+  "domains": [
+    {
+      "n": 32,
+      "correct": 32,
+      "agree": 32
+    },
+    {
+      "n": 32,
+      "correct": 24,
+      "agree": 32
+    }
+  ],
+  "logits_max_abs": 2.86102294921875e-05,
+  "passed": true
+}

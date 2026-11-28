@@ -1,0 +1,11 @@
+Initial test: [{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.0711924284696579}, {'correct': 23, 'n': 32, 'accuracy': 0.71875, 'loss': 0.9911267161369324}]; pretrained protected rank 363
+Domain 0 epoch 1: mean loss 0.27090438
+Domain 0 epoch 2: mean loss 0.26354557
+Domain 0 epoch 3: mean loss 0.25489908
+Domain 0 epoch 4: mean loss 0.25127585
+Domain 0: protected 363 -> 387; elapsed 1.94s; test=[{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.06821218132972717}, {'correct': 23, 'n': 32, 'accuracy': 0.71875, 'loss': 0.9912205934524536}]
+Domain 1 epoch 1: mean loss 0.95668902
+Domain 1 epoch 2: mean loss 0.95232469
+Domain 1 epoch 3: mean loss 0.94605258
+Domain 1 epoch 4: mean loss 0.94303684
+Domain 1: protected 387 -> 395; elapsed 1.51s; test=[{'correct': 32, 'n': 32, 'accuracy': 1.0, 'loss': 0.06818753480911255}, {'correct': 24, 'n': 32, 'accuracy': 0.75, 'loss': 0.9788854718208313}]

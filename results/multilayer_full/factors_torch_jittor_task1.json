@@ -1,0 +1,679 @@
+{
+  "task": 1,
+  "torch": "torch",
+  "jittor": "jittor",
+  "per_projection": {
+    "vis.0.q": {
+      "min_absolute_matching_column_dot": 0.9999757819661871,
+      "min_principal_cosine": 0.999997810109333,
+      "update_norm_torch": 0.012760671638026681,
+      "update_diff": 6.280204716362403e-05,
+      "relative_update_diff": 0.0049215314793050954
+    },
+    "vis.0.k": {
+      "min_absolute_matching_column_dot": 0.9999791466234087,
+      "min_principal_cosine": 0.9999981357980493,
+      "update_norm_torch": 0.013219740635999202,
+      "update_diff": 5.668626092640683e-05,
+      "relative_update_diff": 0.0042880009893720775
+    },
+    "vis.0.v": {
+      "min_absolute_matching_column_dot": 0.9999911163307885,
+      "min_principal_cosine": 0.999995484764367,
+      "update_norm_torch": 0.01373582377498256,
+      "update_diff": 4.949463716636664e-05,
+      "relative_update_diff": 0.0036033249972610023
+    },
+    "vis.0.o": {
+      "min_absolute_matching_column_dot": 0.9999895641300928,
+      "min_principal_cosine": 0.9999913156333265,
+      "update_norm_torch": 0.014022434212455507,
+      "update_diff": 5.840605545225707e-05,
+      "relative_update_diff": 0.004165186626468717
+    },
+    "vis.1.q": {
+      "min_absolute_matching_column_dot": 0.9999765170976831,
+      "min_principal_cosine": 0.9999932028191297,
+      "update_norm_torch": 0.013976777109026835,
+      "update_diff": 6.284668263016782e-05,
+      "relative_update_diff": 0.004496507466630386
+    },
+    "vis.1.k": {
+      "min_absolute_matching_column_dot": 0.9999407021286528,
+      "min_principal_cosine": 0.999994693150856,
+      "update_norm_torch": 0.013610504956242907,
+      "update_diff": 9.959925358163265e-05,
+      "relative_update_diff": 0.007317822072130261
+    },
+    "vis.1.v": {
+      "min_absolute_matching_column_dot": 0.9947005013731126,
+      "min_principal_cosine": 0.999965935414308,
+      "update_norm_torch": 0.01408303690483689,
+      "update_diff": 0.0004914366534267614,
+      "relative_update_diff": 0.034895644792209204
+    },
+    "vis.1.o": {
+      "min_absolute_matching_column_dot": 0.999993671336223,
+      "min_principal_cosine": 0.9999985539150528,
+      "update_norm_torch": 0.014296423706801373,
+      "update_diff": 4.1154013279820656e-05,
+      "relative_update_diff": 0.0028786229426204027
+    },
+    "vis.2.q": {
+      "min_absolute_matching_column_dot": 0.9997948657103467,
+      "min_principal_cosine": 0.9999347363400322,
+      "update_norm_torch": 0.014231772440247436,
+      "update_diff": 0.00013254379927004167,
+      "relative_update_diff": 0.009313232053599168
+    },
+    "vis.2.k": {
+      "min_absolute_matching_column_dot": 0.9999885552706612,
+      "min_principal_cosine": 0.9999930632599852,
+      "update_norm_torch": 0.014220489892566369,
+      "update_diff": 6.495692389863347e-05,
+      "relative_update_diff": 0.004567840094776841
+    },
+    "vis.2.v": {
+      "min_absolute_matching_column_dot": 0.9999742823711889,
+      "min_principal_cosine": 0.9999985990834688,
+      "update_norm_torch": 0.014632776480643851,
+      "update_diff": 5.985214007729695e-05,
+      "relative_update_diff": 0.004090279118010789
+    },
+    "vis.2.o": {
+      "min_absolute_matching_column_dot": 0.9999953787437739,
+      "min_principal_cosine": 0.9999961517367182,
+      "update_norm_torch": 0.014408192580713965,
+      "update_diff": 4.103001370024065e-05,
+      "relative_update_diff": 0.0028476863749837176
+    },
+    "vis.3.q": {
+      "min_absolute_matching_column_dot": 0.9999843564280133,
+      "min_principal_cosine": 0.9999939595290802,
+      "update_norm_torch": 0.013795663779882459,
+      "update_diff": 6.679199291856664e-05,
+      "relative_update_diff": 0.004841520783941265
+    },
+    "vis.3.k": {
+      "min_absolute_matching_column_dot": 0.9999519922669875,
+      "min_principal_cosine": 0.9999851082212595,
+      "update_norm_torch": 0.014197925127011995,
+      "update_diff": 6.894460197273103e-05,
+      "relative_update_diff": 0.004855963202789524
+    },
+    "vis.3.v": {
+      "min_absolute_matching_column_dot": 0.9999858153966533,
+      "min_principal_cosine": 0.9999966288034824,
+      "update_norm_torch": 0.014075900372025567,
+      "update_diff": 4.9420842846631665e-05,
+      "relative_update_diff": 0.0035110253369546865
+    },
+    "vis.3.o": {
+      "min_absolute_matching_column_dot": 0.9816933738876358,
+      "min_principal_cosine": 0.9999965656126086,
+      "update_norm_torch": 0.014147517051566673,
+      "update_diff": 0.0007906647758698205,
+      "relative_update_diff": 0.0558871760315188
+    },
+    "vis.4.q": {
+      "min_absolute_matching_column_dot": 0.999955352787638,
+      "min_principal_cosine": 0.9999601746925593,
+      "update_norm_torch": 0.013942983104667458,
+      "update_diff": 8.167840365192913e-05,
+      "relative_update_diff": 0.005858029306840875
+    },
+    "vis.4.k": {
+      "min_absolute_matching_column_dot": 0.9999215933204252,
+      "min_principal_cosine": 0.9999957585474281,
+      "update_norm_torch": 0.014178842741245689,
+      "update_diff": 8.490126200362875e-05,
+      "relative_update_diff": 0.005987883747144917
+    },
+    "vis.4.v": {
+      "min_absolute_matching_column_dot": 0.9999928043436002,
+      "min_principal_cosine": 0.9999951820543841,
+      "update_norm_torch": 0.014153634122632914,
+      "update_diff": 3.598475179906528e-05,
+      "relative_update_diff": 0.002542439029247088
+    },
+    "vis.4.o": {
+      "min_absolute_matching_column_dot": 0.9999956998765308,
+      "min_principal_cosine": 0.9999983429640145,
+      "update_norm_torch": 0.014212489848650197,
+      "update_diff": 3.195798293320445e-05,
+      "relative_update_diff": 0.0022485843981967448
+    },
+    "vis.5.q": {
+      "min_absolute_matching_column_dot": 0.9999842268482639,
+      "min_principal_cosine": 0.9999964559317408,
+      "update_norm_torch": 0.013680689009864373,
+      "update_diff": 4.427380022049261e-05,
+      "relative_update_diff": 0.003236225908546658
+    },
+    "vis.5.k": {
+      "min_absolute_matching_column_dot": 0.9998915290007975,
+      "min_principal_cosine": 0.9999967061716952,
+      "update_norm_torch": 0.0145913346807759,
+      "update_diff": 8.083116839956381e-05,
+      "relative_update_diff": 0.00553966927412466
+    },
+    "vis.5.v": {
+      "min_absolute_matching_column_dot": 0.9999974417323947,
+      "min_principal_cosine": 0.9999981083493432,
+      "update_norm_torch": 0.014196703014553008,
+      "update_diff": 2.9577763333052083e-05,
+      "relative_update_diff": 0.0020834248136861063
+    },
+    "vis.5.o": {
+      "min_absolute_matching_column_dot": 0.9999968031433036,
+      "min_principal_cosine": 0.9999991460620734,
+      "update_norm_torch": 0.013717327875892521,
+      "update_diff": 2.493476804735352e-05,
+      "relative_update_diff": 0.0018177569474864747
+    },
+    "vis.6.q": {
+      "min_absolute_matching_column_dot": 0.9942162382274354,
+      "min_principal_cosine": 0.9746262074902288,
+      "update_norm_torch": 0.013534645157371211,
+      "update_diff": 0.0010131994875222147,
+      "relative_update_diff": 0.07485970084486537
+    },
+    "vis.6.k": {
+      "min_absolute_matching_column_dot": 0.9985207503245777,
+      "min_principal_cosine": 0.9999910008730352,
+      "update_norm_torch": 0.014979632103685272,
+      "update_diff": 0.00021257673610281736,
+      "relative_update_diff": 0.014191051865053447
+    },
+    "vis.6.v": {
+      "min_absolute_matching_column_dot": 0.9999878391901721,
+      "min_principal_cosine": 0.9999962883247251,
+      "update_norm_torch": 0.013906370213426816,
+      "update_diff": 4.796534934849113e-05,
+      "relative_update_diff": 0.003449163844507738
+    },
+    "vis.6.o": {
+      "min_absolute_matching_column_dot": 0.9999986049695608,
+      "min_principal_cosine": 0.9999986376670242,
+      "update_norm_torch": 0.013270231889270371,
+      "update_diff": 2.2843404474256847e-05,
+      "relative_update_diff": 0.0017214020572411286
+    },
+    "vis.7.q": {
+      "min_absolute_matching_column_dot": 0.9999872867044736,
+      "min_principal_cosine": 0.9999926504866866,
+      "update_norm_torch": 0.013088574275314355,
+      "update_diff": 4.390068033820179e-05,
+      "relative_update_diff": 0.003354122413546635
+    },
+    "vis.7.k": {
+      "min_absolute_matching_column_dot": 0.9999866951285719,
+      "min_principal_cosine": 0.9999913590038748,
+      "update_norm_torch": 0.014085312024409415,
+      "update_diff": 4.4272010399638764e-05,
+      "relative_update_diff": 0.0031431330965843514
+    },
+    "vis.7.v": {
+      "min_absolute_matching_column_dot": 0.9999903537564323,
+      "min_principal_cosine": 0.9999833499282897,
+      "update_norm_torch": 0.013575501946147641,
+      "update_diff": 4.3627560823011174e-05,
+      "relative_update_diff": 0.0032136978062451303
+    },
+    "vis.7.o": {
+      "min_absolute_matching_column_dot": 0.9999935440240026,
+      "min_principal_cosine": 0.9999989806144294,
+      "update_norm_torch": 0.013014571494580874,
+      "update_diff": 2.6367020750780445e-05,
+      "relative_update_diff": 0.002025961497215593
+    },
+    "vis.8.q": {
+      "min_absolute_matching_column_dot": 0.9999731608773598,
+      "min_principal_cosine": 0.9999490039353504,
+      "update_norm_torch": 0.01352629710090636,
+      "update_diff": 7.04680884281032e-05,
+      "relative_update_diff": 0.005209710233511086
+    },
+    "vis.8.k": {
+      "min_absolute_matching_column_dot": 0.9998768672668629,
+      "min_principal_cosine": 0.9997308277879424,
+      "update_norm_torch": 0.014001035166104557,
+      "update_diff": 0.00013038799473845644,
+      "relative_update_diff": 0.009312739607576722
+    },
+    "vis.8.v": {
+      "min_absolute_matching_column_dot": 0.9997125418106002,
+      "min_principal_cosine": 0.9997104800093922,
+      "update_norm_torch": 0.01345757352346642,
+      "update_diff": 0.00014637830473523356,
+      "relative_update_diff": 0.01087702062188171
+    },
+    "vis.8.o": {
+      "min_absolute_matching_column_dot": 0.9999941052572772,
+      "min_principal_cosine": 0.999994176581184,
+      "update_norm_torch": 0.013217115287427311,
+      "update_diff": 3.321796960568179e-05,
+      "relative_update_diff": 0.002513254131730254
+    },
+    "vis.9.q": {
+      "min_absolute_matching_column_dot": 0.9998925189435446,
+      "min_principal_cosine": 0.9996868690977178,
+      "update_norm_torch": 0.013148345654146736,
+      "update_diff": 0.00011788385910441151,
+      "relative_update_diff": 0.008965679957404618
+    },
+    "vis.9.k": {
+      "min_absolute_matching_column_dot": 0.9999205532824601,
+      "min_principal_cosine": 0.999895903727269,
+      "update_norm_torch": 0.013418087328775766,
+      "update_diff": 0.00011489341624195654,
+      "relative_update_diff": 0.008562577767366427
+    },
+    "vis.9.v": {
+      "min_absolute_matching_column_dot": 0.9998749322554349,
+      "min_principal_cosine": 0.9998312765584589,
+      "update_norm_torch": 0.01323586291658563,
+      "update_diff": 0.00011894026192156526,
+      "relative_update_diff": 0.008986211376707694
+    },
+    "vis.9.o": {
+      "min_absolute_matching_column_dot": 0.9998940228222978,
+      "min_principal_cosine": 0.9999951295236938,
+      "update_norm_torch": 0.012500924283257681,
+      "update_diff": 6.362078062289958e-05,
+      "relative_update_diff": 0.005089286134474555
+    },
+    "vis.10.q": {
+      "min_absolute_matching_column_dot": 0.999720954212291,
+      "min_principal_cosine": 0.9999343073670821,
+      "update_norm_torch": 0.012605851264392332,
+      "update_diff": 0.00012560813413785548,
+      "relative_update_diff": 0.009964272265583522
+    },
+    "vis.10.k": {
+      "min_absolute_matching_column_dot": 0.9999271462323361,
+      "min_principal_cosine": 0.999837505358389,
+      "update_norm_torch": 0.013281851356905917,
+      "update_diff": 0.00012329036565837,
+      "relative_update_diff": 0.009282618992288678
+    },
+    "vis.10.v": {
+      "min_absolute_matching_column_dot": 0.9999095640300671,
+      "min_principal_cosine": 0.9999127077569948,
+      "update_norm_torch": 0.01274244437292016,
+      "update_diff": 9.812167835352742e-05,
+      "relative_update_diff": 0.007700381142102728
+    },
+    "vis.10.o": {
+      "min_absolute_matching_column_dot": 0.9999952971392099,
+      "min_principal_cosine": 0.9999936314691216,
+      "update_norm_torch": 0.012608736092819284,
+      "update_diff": 2.6845532740175665e-05,
+      "relative_update_diff": 0.00212912162984078
+    },
+    "vis.11.q": {
+      "min_absolute_matching_column_dot": 0.9999896321497057,
+      "min_principal_cosine": 0.9999727847772971,
+      "update_norm_torch": 0.012119417184960244,
+      "update_diff": 4.99650938310419e-05,
+      "relative_update_diff": 0.0041227307442677
+    },
+    "vis.11.k": {
+      "min_absolute_matching_column_dot": 0.9999875122831153,
+      "min_principal_cosine": 0.9999695180262687,
+      "update_norm_torch": 0.012595005760426778,
+      "update_diff": 5.308093613896315e-05,
+      "relative_update_diff": 0.004214443180783786
+    },
+    "vis.11.v": {
+      "min_absolute_matching_column_dot": 0.9999803099186115,
+      "min_principal_cosine": 0.9999794641989402,
+      "update_norm_torch": 0.01200854997628521,
+      "update_diff": 4.6278993404064114e-05,
+      "relative_update_diff": 0.0038538369324737
+    },
+    "vis.11.o": {
+      "min_absolute_matching_column_dot": 0.9999936303518501,
+      "min_principal_cosine": 0.9999990412834217,
+      "update_norm_torch": 0.010529484813347477,
+      "update_diff": 2.2309476359139152e-05,
+      "relative_update_diff": 0.0021187623853029373
+    },
+    "txt.0.q": {
+      "min_absolute_matching_column_dot": 0.9999973961427207,
+      "min_principal_cosine": 0.9999993647657967,
+      "update_norm_torch": 0.008990761403040672,
+      "update_diff": 9.732727568653861e-06,
+      "relative_update_diff": 0.0010825253982785325
+    },
+    "txt.0.k": {
+      "min_absolute_matching_column_dot": 0.9999958528784707,
+      "min_principal_cosine": 0.9999959189484792,
+      "update_norm_torch": 0.008675605305066768,
+      "update_diff": 1.7475198810798825e-05,
+      "relative_update_diff": 0.002014291590765762
+    },
+    "txt.0.v": {
+      "min_absolute_matching_column_dot": 0.9999989488536949,
+      "min_principal_cosine": 0.9999993484868768,
+      "update_norm_torch": 0.008881215724646261,
+      "update_diff": 1.1153998080670779e-05,
+      "relative_update_diff": 0.0012559089235629442
+    },
+    "txt.0.o": {
+      "min_absolute_matching_column_dot": 0.9999985061802167,
+      "min_principal_cosine": 0.999999568393755,
+      "update_norm_torch": 0.009197650879312062,
+      "update_diff": 9.045053934771052e-06,
+      "relative_update_diff": 0.0009834091392961824
+    },
+    "txt.1.q": {
+      "min_absolute_matching_column_dot": 0.9999914672446049,
+      "min_principal_cosine": 0.9999989534542856,
+      "update_norm_torch": 0.009207287784820361,
+      "update_diff": 1.8910818419470324e-05,
+      "relative_update_diff": 0.002053896745863395
+    },
+    "txt.1.k": {
+      "min_absolute_matching_column_dot": 0.9999909580494108,
+      "min_principal_cosine": 0.9999989964532592,
+      "update_norm_torch": 0.008383394636761644,
+      "update_diff": 1.7596776890396065e-05,
+      "relative_update_diff": 0.0020990037631335207
+    },
+    "txt.1.v": {
+      "min_absolute_matching_column_dot": 0.9999996024914799,
+      "min_principal_cosine": 0.9999995312076808,
+      "update_norm_torch": 0.008880543982520854,
+      "update_diff": 6.846356630941476e-06,
+      "relative_update_diff": 0.0007709388799173597
+    },
+    "txt.1.o": {
+      "min_absolute_matching_column_dot": 0.9999996912278978,
+      "min_principal_cosine": 0.9999997174327375,
+      "update_norm_torch": 0.009222480416217193,
+      "update_diff": 6.770560939458333e-06,
+      "relative_update_diff": 0.000734136656723358
+    },
+    "txt.2.q": {
+      "min_absolute_matching_column_dot": 0.9999926645683237,
+      "min_principal_cosine": 0.9999997025487655,
+      "update_norm_torch": 0.00868927658395255,
+      "update_diff": 1.3917345994941257e-05,
+      "relative_update_diff": 0.0016016691217591074
+    },
+    "txt.2.k": {
+      "min_absolute_matching_column_dot": 0.999997597340402,
+      "min_principal_cosine": 0.9999995245902294,
+      "update_norm_torch": 0.008192137316252754,
+      "update_diff": 9.169837793171807e-06,
+      "relative_update_diff": 0.0011193462022394754
+    },
+    "txt.2.v": {
+      "min_absolute_matching_column_dot": 0.9999983224536884,
+      "min_principal_cosine": 0.9999985990513051,
+      "update_norm_torch": 0.00869967037467514,
+      "update_diff": 1.0705085475445008e-05,
+      "relative_update_diff": 0.0012305162166382372
+    },
+    "txt.2.o": {
+      "min_absolute_matching_column_dot": 0.999999302763279,
+      "min_principal_cosine": 0.9999995250355623,
+      "update_norm_torch": 0.009015025649736148,
+      "update_diff": 9.055272215353436e-06,
+      "relative_update_diff": 0.0010044643872553446
+    },
+    "txt.3.q": {
+      "min_absolute_matching_column_dot": 0.99999938400577,
+      "min_principal_cosine": 0.9999993744239863,
+      "update_norm_torch": 0.009189900864307387,
+      "update_diff": 1.09601133647589e-05,
+      "relative_update_diff": 0.0011926258538138136
+    },
+    "txt.3.k": {
+      "min_absolute_matching_column_dot": 0.9999755836117,
+      "min_principal_cosine": 0.999998767204986,
+      "update_norm_torch": 0.008288688129547419,
+      "update_diff": 2.9135724140649142e-05,
+      "relative_update_diff": 0.003515118880729322
+    },
+    "txt.3.v": {
+      "min_absolute_matching_column_dot": 0.9999904508494389,
+      "min_principal_cosine": 0.9999995079784384,
+      "update_norm_torch": 0.008146808507154523,
+      "update_diff": 1.258096070104783e-05,
+      "relative_update_diff": 0.0015442808910997767
+    },
+    "txt.3.o": {
+      "min_absolute_matching_column_dot": 0.9999926605778428,
+      "min_principal_cosine": 0.9999995326930385,
+      "update_norm_torch": 0.008321136329729913,
+      "update_diff": 1.6347735742869282e-05,
+      "relative_update_diff": 0.0019646037626449868
+    },
+    "txt.4.q": {
+      "min_absolute_matching_column_dot": 0.9999992475057251,
+      "min_principal_cosine": 0.9999993338037301,
+      "update_norm_torch": 0.008774477992072543,
+      "update_diff": 9.21889071355627e-06,
+      "relative_update_diff": 0.0010506483373581015
+    },
+    "txt.4.k": {
+      "min_absolute_matching_column_dot": 0.9999983385056203,
+      "min_principal_cosine": 0.9999992911242112,
+      "update_norm_torch": 0.008701182791457089,
+      "update_diff": 1.5479182825688334e-05,
+      "relative_update_diff": 0.001778974559744447
+    },
+    "txt.4.v": {
+      "min_absolute_matching_column_dot": 0.9999990544682325,
+      "min_principal_cosine": 0.9999995908052123,
+      "update_norm_torch": 0.008774137714332794,
+      "update_diff": 1.0818853914320649e-05,
+      "relative_update_diff": 0.001233038991016491
+    },
+    "txt.4.o": {
+      "min_absolute_matching_column_dot": 0.9999991825810389,
+      "min_principal_cosine": 0.9999995200418254,
+      "update_norm_torch": 0.008255847682374234,
+      "update_diff": 7.4974436836901825e-06,
+      "relative_update_diff": 0.0009081373557432266
+    },
+    "txt.5.q": {
+      "min_absolute_matching_column_dot": 0.9999807923748204,
+      "min_principal_cosine": 0.9999969586767117,
+      "update_norm_torch": 0.009834739868095587,
+      "update_diff": 3.537099193025521e-05,
+      "relative_update_diff": 0.003596535587585856
+    },
+    "txt.5.k": {
+      "min_absolute_matching_column_dot": 0.9999992420007386,
+      "min_principal_cosine": 0.999999437982959,
+      "update_norm_torch": 0.009599897436255493,
+      "update_diff": 8.016415068985942e-06,
+      "relative_update_diff": 0.0008350521578189695
+    },
+    "txt.5.v": {
+      "min_absolute_matching_column_dot": 0.9999991397145346,
+      "min_principal_cosine": 0.9999996851990652,
+      "update_norm_torch": 0.008740912120370673,
+      "update_diff": 9.897272440560582e-06,
+      "relative_update_diff": 0.001132292866495593
+    },
+    "txt.5.o": {
+      "min_absolute_matching_column_dot": 0.9999986394143313,
+      "min_principal_cosine": 0.9999993456709482,
+      "update_norm_torch": 0.008339488703812178,
+      "update_diff": 1.1737365274328208e-05,
+      "relative_update_diff": 0.001407444232038204
+    },
+    "txt.6.q": {
+      "min_absolute_matching_column_dot": 0.9999892835113018,
+      "min_principal_cosine": 0.9999993260405553,
+      "update_norm_torch": 0.008642815413748336,
+      "update_diff": 1.4770263465866215e-05,
+      "relative_update_diff": 0.001708964354644298
+    },
+    "txt.6.k": {
+      "min_absolute_matching_column_dot": 0.9999960399100581,
+      "min_principal_cosine": 0.9999985389773373,
+      "update_norm_torch": 0.008375217900759286,
+      "update_diff": 1.4862559333669338e-05,
+      "relative_update_diff": 0.0017745877790620729
+    },
+    "txt.6.v": {
+      "min_absolute_matching_column_dot": 0.9999995578722318,
+      "min_principal_cosine": 0.9999994836999828,
+      "update_norm_torch": 0.00893445920348539,
+      "update_diff": 7.007941314528306e-06,
+      "relative_update_diff": 0.0007843721880552617
+    },
+    "txt.6.o": {
+      "min_absolute_matching_column_dot": 0.9999901491809933,
+      "min_principal_cosine": 0.9999902026698428,
+      "update_norm_torch": 0.008542344041508797,
+      "update_diff": 1.6228510087165965e-05,
+      "relative_update_diff": 0.0018997724756002212
+    },
+    "txt.7.q": {
+      "min_absolute_matching_column_dot": 0.9999217544925589,
+      "min_principal_cosine": 0.9999943904163531,
+      "update_norm_torch": 0.008735453689198891,
+      "update_diff": 3.852921574766163e-05,
+      "relative_update_diff": 0.004410671399391856
+    },
+    "txt.7.k": {
+      "min_absolute_matching_column_dot": 0.9999982426275515,
+      "min_principal_cosine": 0.9999994727356244,
+      "update_norm_torch": 0.008551785985851447,
+      "update_diff": 1.2985477964286919e-05,
+      "relative_update_diff": 0.0015184521672748617
+    },
+    "txt.7.v": {
+      "min_absolute_matching_column_dot": 0.9999990311212139,
+      "min_principal_cosine": 0.9999995655080018,
+      "update_norm_torch": 0.008513136019877065,
+      "update_diff": 7.90012613994502e-06,
+      "relative_update_diff": 0.0009279924720454664
+    },
+    "txt.7.o": {
+      "min_absolute_matching_column_dot": 0.9999994965470338,
+      "min_principal_cosine": 0.9999994060639242,
+      "update_norm_torch": 0.008048286739550511,
+      "update_diff": 7.287158117936047e-06,
+      "relative_update_diff": 0.0009054297335264955
+    },
+    "txt.8.q": {
+      "min_absolute_matching_column_dot": 0.9999991704051949,
+      "min_principal_cosine": 0.999999402951154,
+      "update_norm_torch": 0.009681754777053008,
+      "update_diff": 1.2466687897360736e-05,
+      "relative_update_diff": 0.0012876475581584006
+    },
+    "txt.8.k": {
+      "min_absolute_matching_column_dot": 0.9999972133260637,
+      "min_principal_cosine": 0.9999987867529568,
+      "update_norm_torch": 0.009094045292629513,
+      "update_diff": 1.777991472523465e-05,
+      "relative_update_diff": 0.0019551161395297656
+    },
+    "txt.8.v": {
+      "min_absolute_matching_column_dot": 0.9999912344437611,
+      "min_principal_cosine": 0.9999993362811221,
+      "update_norm_torch": 0.009213713021004776,
+      "update_diff": 1.5661396476393825e-05,
+      "relative_update_diff": 0.0016997920860667218
+    },
+    "txt.8.o": {
+      "min_absolute_matching_column_dot": 0.9999986801745039,
+      "min_principal_cosine": 0.9999994523377861,
+      "update_norm_torch": 0.008684209844657028,
+      "update_diff": 1.0523469837476886e-05,
+      "relative_update_diff": 0.001211793591555306
+    },
+    "txt.9.q": {
+      "min_absolute_matching_column_dot": 0.9999992797647068,
+      "min_principal_cosine": 0.9999994510046809,
+      "update_norm_torch": 0.008686334584628388,
+      "update_diff": 1.0710722201577406e-05,
+      "relative_update_diff": 0.0012330542989365664
+    },
+    "txt.9.k": {
+      "min_absolute_matching_column_dot": 0.9999960517250717,
+      "min_principal_cosine": 0.9999994250217508,
+      "update_norm_torch": 0.007924150071647746,
+      "update_diff": 1.6643755447572238e-05,
+      "relative_update_diff": 0.002100383674852758
+    },
+    "txt.9.v": {
+      "min_absolute_matching_column_dot": 0.9999992685459475,
+      "min_principal_cosine": 0.9999995051253173,
+      "update_norm_torch": 0.009600459073691638,
+      "update_diff": 7.725051831659509e-06,
+      "relative_update_diff": 0.0008046544204150245
+    },
+    "txt.9.o": {
+      "min_absolute_matching_column_dot": 0.999996648201108,
+      "min_principal_cosine": 0.999999242215306,
+      "update_norm_torch": 0.008778233193631668,
+      "update_diff": 1.707123955750349e-05,
+      "relative_update_diff": 0.001944723861959846
+    },
+    "txt.10.q": {
+      "min_absolute_matching_column_dot": 0.9999991999139177,
+      "min_principal_cosine": 0.999999394888606,
+      "update_norm_torch": 0.009225774630250065,
+      "update_diff": 1.0050344149261518e-05,
+      "relative_update_diff": 0.0010893767246717475
+    },
+    "txt.10.k": {
+      "min_absolute_matching_column_dot": 0.9999989679863412,
+      "min_principal_cosine": 0.9999990471443871,
+      "update_norm_torch": 0.008814742719132629,
+      "update_diff": 1.1528369941896051e-05,
+      "relative_update_diff": 0.0013078509843371178
+    },
+    "txt.10.v": {
+      "min_absolute_matching_column_dot": 0.9999987919620242,
+      "min_principal_cosine": 0.9999996040526854,
+      "update_norm_torch": 0.009445041383588138,
+      "update_diff": 1.2103992534449598e-05,
+      "relative_update_diff": 0.0012815182107599548
+    },
+    "txt.10.o": {
+      "min_absolute_matching_column_dot": 0.9999994813858615,
+      "min_principal_cosine": 0.9999994315838805,
+      "update_norm_torch": 0.009037748827152966,
+      "update_diff": 9.729783937123852e-06,
+      "relative_update_diff": 0.0010765716245501025
+    },
+    "txt.11.q": {
+      "min_absolute_matching_column_dot": 0.9999995212606888,
+      "min_principal_cosine": 0.9999995584451776,
+      "update_norm_torch": 0.010062418123653074,
+      "update_diff": 2.6484266481386212e-05,
+      "relative_update_diff": 0.00263199820917115
+    },
+    "txt.11.k": {
+      "min_absolute_matching_column_dot": 0.9999972680278348,
+      "min_principal_cosine": 0.9999989209561257,
+      "update_norm_torch": 0.008219018398959957,
+      "update_diff": 1.5839845341534513e-05,
+      "relative_update_diff": 0.0019272186254673555
+    },
+    "txt.11.v": {
+      "min_absolute_matching_column_dot": 0.9999979626332288,
+      "min_principal_cosine": 0.999998257248333,
+      "update_norm_torch": 0.008444522777087496,
+      "update_diff": 1.0931952047777981e-05,
+      "relative_update_diff": 0.001294561260162578
+    },
+    "txt.11.o": {
+      "min_absolute_matching_column_dot": 0.9999997198335772,
+      "min_principal_cosine": 0.9999995367647118,
+      "update_norm_torch": 0.009527435497559836,
+      "update_diff": 3.682800939394847e-05,
+      "relative_update_diff": 0.003865469296893256
+    }
+  }
+}

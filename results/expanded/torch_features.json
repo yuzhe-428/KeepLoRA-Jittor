@@ -1,0 +1,13 @@
+{
+  "samples_sha256": "84a67d5b167d04d9982fe4f587a710ebb5904b796ac3491b919cd7cccf137460",
+  "encoded_train": 1760,
+  "encoded_test": 1760,
+  "class_prompts": 110,
+  "threads": 4,
+  "torch": "2.7.1+cu128",
+  "invocation_seconds": 130.83348320000005,
+  "reused_images": {
+    "train": 1760,
+    "test": 720
+  }
+}

@@ -1,0 +1,1761 @@
+dataset,source_row,truth,torch-pretrained_task0_logits,torch-pretrained_reload,torch-history_task0_logits,torch-history_reload,jittor-pretrained_task0_logits,jittor-pretrained_reload,jittor-history_task0_logits,jittor-history_reload
+CIFAR-100,7300,turtle,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,1014,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,9846,crocodile,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,8190,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,2084,skyscraper,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,3698,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,3180,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,1541,boy,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,5799,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,5179,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,765,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,9620,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,214,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,1681,maple tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,3853,wardrobe,man,man,man,man,man,man,man,man
+CIFAR-100,3653,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,1212,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,4760,apple,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,968,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,1678,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,8926,woman,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,3911,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,799,dinosaur,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,3144,shark,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,9188,spider,man,man,man,man,man,man,man,man
+CIFAR-100,1484,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,4298,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,5882,bowl,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,7383,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9884,rose,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,738,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,8526,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,786,clock,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4183,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,9559,streetcar,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,170,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,9044,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,2055,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,1798,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,5336,raccoon,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,8904,leopard,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,1938,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,8749,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,7922,train,train,train,train,train,train,train,train,train
+CIFAR-100,2597,castle,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,270,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5079,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,4363,table,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,9128,cup,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,166,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,8539,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,4224,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,4318,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,8879,porcupine,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,1704,seal,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,3984,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,5720,otter,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,2641,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,4163,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,6462,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,5955,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,8732,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,2113,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,2385,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,8174,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,7086,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,3620,crocodile,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,575,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,6792,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,7550,telephone,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,4701,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,9879,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,2541,pear,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,1508,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,8624,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,4331,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,4497,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,7754,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,9761,pine tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,8686,tank,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,9840,plate,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,9911,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,3324,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,6037,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,4060,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,2201,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,4126,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,4179,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,9845,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,7766,trout,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,9415,porcupine,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,4817,beaver,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,1246,table,table,table,table,table,table,table,table,table
+CIFAR-100,5106,otter,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,1070,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,9371,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,7966,beaver,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,2411,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,6428,beaver,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,1214,lobster,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,3735,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8334,leopard,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,6855,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,2859,cockroach,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,9465,television,television,television,television,television,television,television,television,television
+CIFAR-100,4665,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,1507,house,house,house,house,house,house,house,house,house
+CIFAR-100,9642,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,9182,possum,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,8363,snail,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,1220,streetcar,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,2088,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,4386,bowl,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,8466,cloud,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,9060,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,328,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,9191,television,television,television,television,television,television,television,television,television
+CIFAR-100,6775,boy,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,1408,bicycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,2178,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,6263,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,1793,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,6289,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,8468,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,4236,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3833,road,road,road,road,road,road,road,road,road
+CIFAR-100,4780,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,7486,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,4417,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,207,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,8100,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,5885,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,7417,leopard,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,5298,tiger,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,9012,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,4885,couch,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,2325,ray,ray,ray,ray,ray,ray,ray,ray,ray
+CIFAR-100,5702,television,house,house,house,house,house,house,house,house
+CIFAR-100,1903,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,8772,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,4289,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,3758,palm tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,2426,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,3286,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,3084,pine tree,house,house,house,house,house,house,house,house
+CIFAR-100,5518,beetle,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,559,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,887,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,1290,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,5993,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,889,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,2407,cloud,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,6164,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,9691,lobster,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,4430,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,8326,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,8952,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,5430,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,2595,lizard,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,9729,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,7160,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,1604,road,road,road,road,road,road,road,road,road
+CIFAR-100,5290,caterpillar,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,6166,can,can,can,can,can,can,can,can,can
+CIFAR-100,674,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,2696,sea,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,8734,road,road,road,road,road,road,road,road,road
+CIFAR-100,3008,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,8371,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,8002,beaver,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,7560,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,7722,house,house,house,house,house,house,house,house,house
+CIFAR-100,2285,house,house,house,house,house,house,house,house,house
+CIFAR-100,1560,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,9315,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,9113,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,307,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,2652,squirrel,man,man,man,man,man,man,man,man
+CIFAR-100,7237,lobster,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,6838,rose,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,4559,cattle,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,5113,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,9455,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,6202,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,3988,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,1525,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,5073,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,9378,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,5667,shark,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,3030,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,323,ray,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,2416,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,1637,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,4931,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,2910,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,8163,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,2799,beaver,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,3635,maple tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,1375,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,7343,man,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,906,squirrel,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,554,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,306,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,7571,can,can,can,can,can,can,can,can,can
+CIFAR-100,2266,kangaroo,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,2116,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,4833,hamster,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,4262,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,929,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8608,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,5597,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,245,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,1739,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,6795,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,7009,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,5466,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,5166,cup,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,8406,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,1186,porcupine,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,5158,maple tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,2638,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,7851,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,2232,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,3514,bear,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,1797,train,train,train,train,train,train,train,train,train
+CIFAR-100,9680,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,6283,sea,road,road,road,road,road,road,road,road
+CIFAR-100,5181,sunflower,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,910,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,3931,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,2341,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,5774,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,9476,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,1253,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,4291,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,2760,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,2432,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,7045,streetcar,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,4541,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,1884,lobster,lobster,lobster,lobster,lobster,lobster,lobster,lobster,lobster
+CIFAR-100,2660,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,6467,caterpillar,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,6487,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,6008,flatfish,man,man,man,man,man,man,man,man
+CIFAR-100,2442,ray,ray,ray,ray,ray,ray,ray,ray,ray
+CIFAR-100,7898,seal,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,6890,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,4793,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,1350,bee,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,1060,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,6685,oak tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,2732,seal,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,2289,road,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,2435,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,2515,orchid,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,1191,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,7254,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,8790,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,1953,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,5856,shark,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,2531,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,4338,flatfish,man,man,man,man,man,man,man,man
+CIFAR-100,5490,train,train,train,train,train,train,train,train,train
+CIFAR-100,4371,turtle,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,1154,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,6630,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,3140,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,3729,tiger,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,7017,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,239,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,8080,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,9270,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,6068,beaver,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,2301,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,2351,couch,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,1642,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,7750,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,3501,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,4069,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,6585,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,5522,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,950,maple tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,2726,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,2036,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,5776,bed,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9936,leopard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,6748,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,5654,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,1406,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,1563,castle,house,house,house,house,house,house,house,house
+CIFAR-100,7271,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,7578,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,6987,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,9276,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,7655,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,6291,man,man,man,man,man,man,man,man,man
+CIFAR-100,2279,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,7562,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,4576,shrew,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,1617,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,3970,house,house,house,house,house,house,house,house,house
+CIFAR-100,5712,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,5159,kangaroo,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,3895,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,2708,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,7037,mouse,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,2678,leopard,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,5261,bear,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,8315,rose,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,7248,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,9957,lobster,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,1495,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,2669,skunk,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,9828,television,television,television,television,television,television,television,television,television
+CIFAR-100,456,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,4845,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,5125,skunk,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,5402,dolphin,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,5616,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,1734,bed,table,table,table,table,table,table,table,table
+CIFAR-100,5652,cloud,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,9064,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,6779,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,6631,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,5603,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,891,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,8097,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,1164,ray,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,3916,beaver,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,9807,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,1259,man,man,man,man,man,man,man,man,man
+CIFAR-100,5656,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,4014,television,television,television,television,television,television,television,television,television
+CIFAR-100,9310,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,1860,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,4145,crab,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,7767,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,9605,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,4528,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,7006,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,2352,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,4503,shark,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5875,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,5095,porcupine,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,429,flatfish,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,7476,porcupine,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,4991,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,3262,turtle,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,8430,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,1354,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,7457,tulip,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,3133,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,7790,sweet pepper,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,4048,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,6888,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,7857,television,television,television,television,television,television,television,television,television
+CIFAR-100,289,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,7128,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,654,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,1005,train,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,3139,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,1804,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,2495,house,house,house,house,house,house,house,house,house
+CIFAR-100,462,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,2785,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,2359,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,8843,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,8986,train,train,train,train,train,train,train,train,train
+CIFAR-100,2764,porcupine,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,3778,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,6501,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,9247,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,2369,streetcar,train,train,train,train,train,train,train,train
+CIFAR-100,2950,plain,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,438,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,5819,leopard,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,835,can,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,8056,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,1883,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,5523,crocodile,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,5997,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,4402,crocodile,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,2700,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,7264,ray,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,8032,crab,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,3274,caterpillar,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,3996,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,5963,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,8689,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,1986,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,8598,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,7930,aquarium fish,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,2146,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,5208,skunk,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,1995,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,6000,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,4264,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,6547,motorcycle,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,9742,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,7332,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,7880,can,can,can,can,can,can,can,can,can
+CIFAR-100,2681,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,1448,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,2721,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,5387,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,2255,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,88,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,6455,lizard,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5157,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,5031,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,64,beetle,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,1529,table,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,6905,bridge,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,7468,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,7661,train,train,train,train,train,train,train,train,train
+CIFAR-100,2630,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,379,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,5873,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,518,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,2130,chimpanzee,man,man,man,man,man,man,man,man
+CIFAR-100,9109,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,9651,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,2048,beaver,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,3482,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,4552,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,6400,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,3929,turtle,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,4065,bottle,can,can,can,can,can,can,can,can
+CIFAR-100,1570,leopard,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,7206,house,house,house,house,house,house,house,house,house
+CIFAR-100,2337,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,199,television,television,television,television,television,television,television,television,television
+CIFAR-100,6960,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,3268,flatfish,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,3920,house,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,122,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,148,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,8870,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,3644,fox,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,7582,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,3882,lizard,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,7931,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,3536,flatfish,man,man,man,man,man,man,man,man
+CIFAR-100,2097,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,3961,kangaroo,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,100,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,418,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,7932,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,7890,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,2655,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4954,flatfish,man,man,man,man,man,man,man,man
+CIFAR-100,2458,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,3795,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,914,pine tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8845,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5323,plain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,1356,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,1172,can,can,can,can,can,can,can,can,can
+CIFAR-100,6363,skunk,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,9355,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,5676,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,4565,maple tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,8592,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,1716,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,6159,couch,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,6841,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,7761,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,2563,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,129,man,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,7854,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,2212,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,2601,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,6762,train,train,train,train,train,train,train,train,train
+CIFAR-100,1141,forest,television,television,television,television,television,television,television,television
+CIFAR-100,5317,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,8475,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,7114,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,5660,road,road,road,road,road,road,road,road,road
+CIFAR-100,2807,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,7016,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,9733,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,9253,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,7544,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,6634,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,5332,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,4769,clock,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,3429,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,1055,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,509,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,8189,bear,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,604,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,9076,turtle,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,9250,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,648,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,1545,streetcar,train,train,train,train,train,train,train,train
+CIFAR-100,6279,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,8411,television,television,television,television,television,television,television,television,television
+CIFAR-100,7249,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,557,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,8287,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,2602,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,5254,kangaroo,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,6927,tulip,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,3074,leopard,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,2498,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,5751,ray,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,264,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,2998,lizard,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,8351,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,6974,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,6658,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,8958,bus,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,5218,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,1074,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,9979,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,8929,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,8456,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,6419,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,6341,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,8822,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9818,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,519,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,4689,couch,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,1574,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,162,television,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,3178,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,9233,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,1741,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,1668,crocodile,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,3633,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,1363,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,2138,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4352,lion,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,3271,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,7359,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,4984,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,8850,snail,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,3595,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,7868,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,2210,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,8183,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,4510,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,2577,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,8612,whale,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,3548,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,2303,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,5622,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,9297,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,9794,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,689,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,3809,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,606,raccoon,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,4102,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,2763,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,8484,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,9843,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,8407,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,8583,television,television,television,television,television,television,television,television,television
+CIFAR-100,4655,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,9154,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,635,plain,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,9351,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,9345,motorcycle,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,4460,pine tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,1034,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,9774,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,4621,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,2382,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,994,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,2579,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,1373,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,8935,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,7336,shrew,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,6290,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,6660,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,1921,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,7689,aquarium fish,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,720,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,1353,rabbit,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,2068,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,4442,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,291,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,8739,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,4467,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,2952,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,6556,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,2532,ray,ray,ray,ray,ray,ray,ray,ray,ray
+CIFAR-100,1208,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,9383,whale,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,5544,train,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,8938,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,4403,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,789,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,1613,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,769,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,6262,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,3310,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,6003,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,8947,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,1526,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,7342,road,road,road,road,road,road,road,road,road
+CIFAR-100,9887,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,9859,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,6513,turtle,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,2827,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,3522,caterpillar,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,4117,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,2865,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,6328,skunk,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,7236,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,2782,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,4082,boy,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,2803,girl,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,5971,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,6741,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,8996,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,3974,lawn mower,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,607,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,2938,couch,table,table,table,table,table,table,table,table
+CIFAR-100,7111,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,5178,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,3626,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,4985,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,2987,can,can,can,can,can,can,can,can,can
+CIFAR-100,5303,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,5052,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,1008,dolphin,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,2607,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,1547,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,3962,mushroom,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,4079,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,7027,table,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,6551,tulip,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,7317,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,3247,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,50,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,7708,shrew,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,8299,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,2960,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,8202,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,8510,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,4582,oak tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,8632,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,5729,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,8145,girl,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,1076,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,6101,train,train,train,train,train,train,train,train,train
+CIFAR-100,5465,bus,road,road,road,road,road,road,road,road
+CIFAR-100,2667,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,6868,whale,mouse,mouse,mouse,mouse,mouse,mouse,mouse,mouse
+CIFAR-100,8176,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,2470,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,6240,cloud,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,9147,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,7065,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,2286,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,169,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,7262,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,770,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,6667,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,4755,sweet pepper,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,5155,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,6963,skyscraper,house,house,house,house,house,house,house,house
+CIFAR-100,5185,leopard,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,9739,dinosaur,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,9336,pine tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8974,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,7864,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,2506,willow tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8645,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,6687,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,8099,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,527,tiger,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,9890,shark,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,2629,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,3785,otter,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,6982,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,3956,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,7448,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,471,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,2521,man,man,man,man,man,man,man,man,man
+CIFAR-100,127,mouse,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,616,man,man,man,man,man,man,man,man,man
+CIFAR-100,865,bowl,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,1099,streetcar,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,8264,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,7596,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,1285,ray,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,4330,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,1178,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,5459,plain,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,466,forest,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,5116,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,2751,bee,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,5346,plate,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,4109,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,8757,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,7073,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,6424,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,4309,palm tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,7110,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,7748,television,television,television,television,television,television,television,television,television
+CIFAR-100,4888,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,6144,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,6136,shrew,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,7701,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,9823,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,3063,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4891,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,5527,can,can,can,can,can,can,can,can,can
+CIFAR-100,5629,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,5846,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,32,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,9028,table,table,table,table,table,table,table,table,table
+CIFAR-100,4807,castle,house,house,house,house,house,house,house,house
+CIFAR-100,9283,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,1962,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,682,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,8290,road,road,road,road,road,road,road,road,road
+CIFAR-100,4204,plate,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,641,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,8766,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,768,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,7639,lion,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,6617,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,2436,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,2213,clock,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,8457,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,9580,bed,table,table,table,table,table,table,table,table
+CIFAR-100,6678,otter,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,3459,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,6820,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,6119,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,8401,forest,road,road,road,road,road,road,road,road
+CIFAR-100,4399,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,8336,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,4726,pine tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,9494,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,5548,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4638,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,131,can,can,can,can,can,can,can,can,can
+CIFAR-100,1043,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,7538,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,9307,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,8667,girl,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,7488,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,7283,leopard,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,3565,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,1369,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,2590,lizard,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,7875,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,7862,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,8785,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,1358,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,4125,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,3125,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,3815,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,7956,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,1892,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,1439,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,4138,kangaroo,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,9779,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,3470,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,4961,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,8721,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,2644,seal,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,5249,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,9872,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,2109,bowl,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,2858,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,219,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,7522,plate,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,8972,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,2583,possum,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,2008,ray,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,4256,house,house,house,house,house,house,house,house,house
+CIFAR-100,9032,girl,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,1618,ray,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,681,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,2566,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,2053,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,2162,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,3976,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,1790,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,3118,elephant,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,4061,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,4107,bear,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,4944,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,6583,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,8418,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,4243,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,343,poppy,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,227,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,9663,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,304,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,8888,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,6718,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,9437,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,9546,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,55,flatfish,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,36,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,1468,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,6712,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,2012,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,8027,caterpillar,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,2459,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,5941,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,1410,bowl,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,1867,beetle,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,9290,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,5400,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,1271,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,5084,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,5996,boy,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,4172,road,road,road,road,road,road,road,road,road
+CIFAR-100,4577,raccoon,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,3495,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,4422,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,4998,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,5824,beetle,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,9175,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,9596,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,9533,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,6074,television,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,8643,pear,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,2509,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,5575,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,5594,aquarium fish,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,4419,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,9328,caterpillar,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,8812,bottle,can,can,can,can,can,can,can,can
+CIFAR-100,8554,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,5259,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,3672,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,3547,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,7603,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,625,possum,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,9470,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,1780,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,4593,snake,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,6919,orchid,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,2701,house,house,house,house,house,house,house,house,house
+CIFAR-100,4779,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,8205,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,7202,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,5009,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,3383,road,road,road,road,road,road,road,road,road
+CIFAR-100,7496,forest,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,3001,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,9678,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,5027,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,6798,bear,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,5745,otter,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,187,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,3849,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,8896,house,house,house,house,house,house,house,house,house
+CIFAR-100,806,bowl,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,7721,television,television,television,television,television,television,television,television,television
+CIFAR-100,8621,poppy,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,4462,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,9754,lobster,man,man,man,man,man,man,man,man
+CIFAR-100,7451,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,9445,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,872,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,6866,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,3445,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,3489,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,1861,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,794,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,3196,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,319,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,2264,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,4106,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,8648,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,8683,maple tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,4879,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,2508,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,9414,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,6478,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,6922,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,4675,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,5339,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,8060,lamp,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,157,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,5394,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,4404,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,6651,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,1044,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,2534,lobster,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,254,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,8185,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,1222,snail,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,3993,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,4506,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,5141,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,6552,wolf,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,450,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,6103,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,4743,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,4393,man,man,man,man,man,man,man,man,man
+CIFAR-100,7200,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,8761,trout,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,6721,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,8410,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,9945,beaver,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,1802,road,road,road,road,road,road,road,road,road
+CIFAR-100,7830,train,train,train,train,train,train,train,train,train
+CIFAR-100,9789,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,3528,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,7899,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,5533,streetcar,train,train,train,train,train,train,train,train
+CIFAR-100,341,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,4222,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,7185,porcupine,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,8718,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,6887,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5213,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,1188,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,6642,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,1504,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,8919,orchid,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,980,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,1398,bicycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,6956,lobster,lobster,lobster,lobster,lobster,lobster,lobster,lobster,lobster
+CIFAR-100,9722,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,1844,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,5057,lawn mower,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,8373,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,2895,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,1682,man,man,man,man,man,man,man,man,man
+CIFAR-100,6073,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,7753,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,8617,raccoon,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,7106,porcupine,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,2685,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,2981,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,1968,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,4512,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,314,lion,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,2151,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,3695,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,6680,otter,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,8142,spider,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,2818,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,3035,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,5735,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,7187,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,5828,house,house,house,house,house,house,house,house,house
+CIFAR-100,868,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,4164,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,7207,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,5708,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,9103,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,2699,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,1674,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,1699,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,3848,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,4364,skunk,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,6928,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,4229,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,1717,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,9746,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,1215,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,9901,worm,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,7554,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,4304,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,5271,hamster,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3563,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5977,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,4188,worm,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,4962,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,1743,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,3004,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,8882,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,3832,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,957,bus,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,2510,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,1016,house,house,house,house,house,house,house,house,house
+CIFAR-100,3537,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,1033,seal,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,8980,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,3458,skyscraper,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,4152,house,house,house,house,house,house,house,house,house
+CIFAR-100,6169,couch,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,3378,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,7048,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,1347,snake,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,9489,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,991,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,8417,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,7233,butterfly,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,7393,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,4649,possum,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,2353,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,3834,man,man,man,man,man,man,man,man,man
+CIFAR-100,7055,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,3306,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,2542,can,can,can,can,can,can,can,can,can
+CIFAR-100,4292,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,5583,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,4187,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,2176,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,6181,road,road,road,road,road,road,road,road,road
+CIFAR-100,1552,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,3588,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,6398,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,6148,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,9716,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,1516,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,1432,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,1180,whale,whale,whale,whale,whale,whale,whale,whale,whale
+CIFAR-100,4921,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,3789,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,4935,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,5426,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,6800,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,1156,turtle,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,6201,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,8026,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,8385,shrew,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,2332,mushroom,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,7501,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,2044,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,5137,squirrel,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,2902,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,9600,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,4053,television,television,television,television,television,television,television,television,television
+CIFAR-100,5428,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,5272,train,train,train,train,train,train,train,train,train
+CIFAR-100,4713,spider,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,1568,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,1936,man,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,8707,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,1864,tractor,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,8934,crocodile,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,9586,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,8959,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,8042,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,675,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,8464,couch,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,2969,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,4979,train,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,5251,can,can,can,can,can,can,can,can,can
+CIFAR-100,1949,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,2712,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,5954,shrew,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,6732,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,777,tiger,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,974,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,3611,ray,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,855,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,6255,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,2746,mouse,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,3797,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,1909,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,2900,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,1436,trout,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,7630,trout,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,2260,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,9483,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,4146,lobster,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,7167,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,913,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,8670,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,7231,man,man,man,man,man,man,man,man,man
+CIFAR-100,3963,crocodile,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,6473,seal,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,8365,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,2588,road,road,road,road,road,road,road,road,road
+CIFAR-100,7279,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,5688,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3829,lobster,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,3651,tulip,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,472,butterfly,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,324,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,5327,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,709,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,6052,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,7452,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,5817,streetcar,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,5200,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,8671,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,6758,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,7788,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,6612,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8913,forest,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,2796,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,5440,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,9685,house,house,house,house,house,house,house,house,house
+CIFAR-100,7117,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,9169,train,train,train,train,train,train,train,train,train
+CIFAR-100,8281,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,8973,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,7218,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,9675,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,9079,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,9400,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,481,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,6305,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,7094,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,8104,caterpillar,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,8800,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,1145,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,3700,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,8647,shrew,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,6013,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,7100,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,7959,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,4340,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,9131,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,7326,mouse,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,198,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,8194,forest,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,7926,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,6980,man,man,man,man,man,man,man,man,man
+CIFAR-100,4358,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,7945,table,table,table,table,table,table,table,table,table
+CIFAR-100,8275,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,3869,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,146,couch,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,4571,ray,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,6174,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,9930,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,622,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,6249,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,2922,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,3291,leopard,leopard,leopard,leopard,leopard,leopard,leopard,leopard,leopard
+CIFAR-100,6940,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,4589,tulip,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,2107,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,704,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3830,snail,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,6014,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,9958,can,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,2749,road,road,road,road,road,road,road,road,road
+CIFAR-100,8493,road,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,9751,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,5467,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,6333,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8423,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,1632,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,6931,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,8809,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,479,couch,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,4360,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,2410,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,8074,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,4615,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,508,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,372,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,8791,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,7251,dinosaur,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,1443,crocodile,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,7573,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,7399,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,5023,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,4320,leopard,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,8946,man,man,man,man,man,man,man,man,man
+CIFAR-100,2488,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,9568,possum,road,road,road,road,road,road,road,road
+CIFAR-100,8414,can,can,can,can,can,can,can,can,can
+CIFAR-100,3330,train,train,train,train,train,train,train,train,train
+CIFAR-100,6176,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,7587,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,5573,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,3900,train,train,train,train,train,train,train,train,train
+CIFAR-100,2054,turtle,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,7740,beetle,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,6404,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,7436,cup,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,724,man,man,man,man,man,man,man,man,man
+CIFAR-100,9204,whale,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,4279,spider,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,3379,leopard,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,1213,plain,road,road,road,road,road,road,road,road
+CIFAR-100,8693,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,6271,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,712,wolf,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,2761,snail,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,7178,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,4819,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,4395,lobster,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,4840,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,6200,tank,house,house,house,house,house,house,house,house
+CIFAR-100,5906,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,7152,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,5030,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,6257,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,7681,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,3349,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,4566,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,725,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,9072,crocodile,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,1395,pine tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,8498,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,8591,boy,man,man,man,man,man,man,man,man
+CIFAR-100,9082,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,5693,forest,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,107,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,8625,tiger,leopard,leopard,leopard,leopard,leopard,leopard,leopard,leopard
+CIFAR-100,831,poppy,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,7863,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,1387,bridge,bridge,forest,bridge,bridge,bridge,forest,bridge,bridge
+CIFAR-100,380,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,1225,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,9116,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,5252,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,7949,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle,bicycle
+CIFAR-100,7090,table,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9607,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,5604,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,1732,chimpanzee,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,5907,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,2302,bowl,plate,clock,plate,plate,plate,clock,plate,plate
+CIFAR-100,9442,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,6962,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,404,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,7390,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,5333,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,7529,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,4381,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,2090,bee,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,6816,fox,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,3093,poppy,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,1057,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,4711,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,5595,can,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,4484,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,9067,butterfly,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,659,hamster,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,8854,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,9459,beaver,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,3897,train,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,7358,lamp,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,3419,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,2414,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,3042,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,8297,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,3331,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,8760,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,1760,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,9999,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,6077,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3925,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,818,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,7670,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,411,willow tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,5859,caterpillar,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,4804,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,1466,otter,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,9464,whale,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,7787,mushroom,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,3112,lizard,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,6584,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,5850,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,764,otter,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,5480,shrew,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,7278,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,90,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,2001,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,5960,baby,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,3810,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,4128,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,2974,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,8117,shrew,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,3791,oak tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,9997,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,3305,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,541,pear,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,5268,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,1211,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,3901,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,6007,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,8960,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,6506,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,7659,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,3768,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,5476,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,5093,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,4716,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,506,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,6538,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,3448,bed,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,4382,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,6440,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,4303,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,9335,lobster,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,4022,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,9595,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,6698,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,2056,snail,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,3228,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,1767,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,1343,mouse,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,8451,lobster,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,2160,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,4787,lion,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,7025,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,3352,mushroom,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,5891,worm,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,5082,wardrobe,house,house,house,house,house,house,house,house
+CIFAR-100,5374,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,3067,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,359,raccoon,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,7680,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,4966,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,406,seal,seal,seal,seal,seal,seal,seal,seal,seal
+CIFAR-100,2723,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,4135,flatfish,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,2430,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,6649,bear,bear,bear,bear,bear,bear,bear,bear,bear
+CIFAR-100,5183,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,3982,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,24,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,4846,girl,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,3167,skyscraper,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,6991,squirrel,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,2536,willow tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,6117,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,1784,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,1168,man,man,man,man,man,man,man,man,man
+CIFAR-100,9835,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,3106,bus,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,9655,can,can,can,can,can,can,can,can,can
+CIFAR-100,2033,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,1873,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,4263,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,8747,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,9687,maple tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,7840,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,3130,possum,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,9815,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,6661,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,2753,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,3032,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,1546,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,4464,bus,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,2225,ray,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,2396,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,1989,baby,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,7906,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,7640,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,6075,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,6839,poppy,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,1455,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,7568,lizard,couch,couch,couch,couch,couch,couch,couch,couch
+CIFAR-100,1221,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,7440,woman,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,6276,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,173,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,4481,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,7162,flatfish,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,5610,forest,forest,forest,forest,forest,forest,forest,forest,forest
+CIFAR-100,7428,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,5556,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,19,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,2094,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,1612,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,1032,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom,mushroom
+CIFAR-100,1876,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,747,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,6324,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,8590,bowl,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9110,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,167,worm,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,2849,beaver,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,155,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon,raccoon
+CIFAR-100,9424,baby,bed,bed,bed,bed,bed,bed,bed,bed
+CIFAR-100,9502,shrew,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,4816,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,7363,road,road,road,road,road,road,road,road,road
+CIFAR-100,6232,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,1533,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,2433,man,man,man,man,man,man,man,man,man
+CIFAR-100,4051,lobster,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,7666,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,2993,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,4166,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,8258,tractor,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,3450,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,366,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,3818,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree,willow tree
+CIFAR-100,6180,snake,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,5016,leopard,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,9014,camel,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,9813,ray,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,2842,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,5690,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,5450,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,6599,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,3102,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,9681,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,7676,tiger,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,2737,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,384,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,1122,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,1216,cattle,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,2658,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,4297,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,5308,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,3279,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,4557,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,6054,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,5022,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,9993,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,9666,cup,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,4253,table,house,house,house,house,house,house,house,house
+CIFAR-100,691,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger,tiger
+CIFAR-100,3451,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,358,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,4773,table,table,table,table,table,table,table,table,table
+CIFAR-100,4049,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,7431,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,1262,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,8261,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine,porcupine
+CIFAR-100,7072,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,998,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,4809,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard,keyboard
+CIFAR-100,223,snail,snail,snail,snail,snail,snail,snail,snail,snail
+CIFAR-100,9273,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,2871,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,3071,shark,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,8057,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,9852,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,4356,ray,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,9697,cup,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,8094,pine tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,3418,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,3348,bowl,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,3454,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,639,table,table,table,table,table,table,table,table,table
+CIFAR-100,1136,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,451,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,3417,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach,cockroach
+CIFAR-100,2293,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,8465,girl,woman,woman,woman,woman,woman,woman,woman,woman
+CIFAR-100,326,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,4044,squirrel,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,2374,elephant,camel,camel,camel,camel,camel,camel,camel,camel
+CIFAR-100,4370,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,5007,lamp,television,television,television,television,television,television,television,television
+CIFAR-100,1066,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,3874,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,9926,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant,elephant
+CIFAR-100,9829,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,7503,fox,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,5639,caterpillar,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,445,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,576,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit,rabbit
+CIFAR-100,9554,spider,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,9983,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,9863,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,250,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,4629,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,1380,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,6445,spider,spider,spider,spider,spider,spider,spider,spider,spider
+CIFAR-100,7591,poppy,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,1925,apple,apple,apple,apple,apple,apple,apple,apple,apple
+CIFAR-100,6613,shark,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,6427,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle,cattle
+CIFAR-100,2822,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,3705,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,2715,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe,wardrobe
+CIFAR-100,8750,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile,crocodile
+CIFAR-100,8307,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,7410,television,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,6171,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,7433,mouse,shrew,shrew,shrew,shrew,shrew,shrew,shrew,shrew
+CIFAR-100,1059,lobster,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,6572,road,road,road,road,road,road,road,road,road
+CIFAR-100,3505,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,9707,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,9170,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee,chimpanzee
+CIFAR-100,9434,turtle,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,3555,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud,cloud
+CIFAR-100,4520,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,453,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar,caterpillar
+CIFAR-100,1118,otter,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,8166,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,9157,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,3297,trout,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish,flatfish
+CIFAR-100,1736,house,house,house,house,house,house,house,house,house
+CIFAR-100,8676,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard,lizard
+CIFAR-100,1187,tank,house,house,house,house,house,house,house,house
+CIFAR-100,2154,can,can,can,can,can,can,can,can,can
+CIFAR-100,3104,leopard,leopard,leopard,leopard,leopard,leopard,leopard,leopard,leopard
+CIFAR-100,3686,crab,crab,crab,crab,crab,crab,crab,crab,crab
+CIFAR-100,8726,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,2206,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel,squirrel
+CIFAR-100,8212,tank,house,house,house,house,house,house,house,house
+CIFAR-100,4536,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar,streetcar
+CIFAR-100,9343,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,5883,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,3282,clock,clock,clock,clock,clock,clock,clock,clock,clock
+CIFAR-100,1669,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,7019,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,8961,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly,butterfly
+CIFAR-100,5623,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,141,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,70,raccoon,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,5975,rose,rose,rose,rose,rose,rose,rose,rose,rose
+CIFAR-100,5790,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,1337,porcupine,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,6979,forest,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,8461,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,2284,table,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,5780,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,5305,ray,shark,shark,shark,shark,shark,shark,shark,shark
+CIFAR-100,6519,bowl,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,232,maple tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree,pine tree
+CIFAR-100,4747,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,7320,tank,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,2634,possum,possum,possum,possum,possum,possum,possum,possum,possum
+CIFAR-100,8266,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,5211,sweet pepper,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,3915,table,table,table,table,table,table,table,table,table
+CIFAR-100,1416,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper,sweet pepper
+CIFAR-100,7089,table,table,table,table,table,table,table,table,table
+CIFAR-100,3340,caterpillar,worm,worm,worm,worm,worm,worm,worm,worm
+CIFAR-100,2821,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster,hamster
+CIFAR-100,2466,otter,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,4092,sea,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,1487,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,7598,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,6914,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle,motorcycle
+CIFAR-100,3966,bee,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,636,plate,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,9485,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,9350,table,table,table,table,table,table,table,table,table
+CIFAR-100,8435,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,4178,girl,girl,girl,girl,girl,girl,girl,girl,girl
+CIFAR-100,4133,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,6692,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,8260,table,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,6227,baby,baby,baby,baby,baby,baby,baby,baby,baby
+CIFAR-100,8403,porcupine,beaver,beaver,beaver,beaver,beaver,beaver,beaver,beaver
+CIFAR-100,4041,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper,skyscraper
+CIFAR-100,4948,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,897,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,7132,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree,palm tree
+CIFAR-100,5280,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain,mountain
+CIFAR-100,2334,lobster,bottle,bottle,bottle,bottle,bottle,bottle,bottle,bottle
+CIFAR-100,6175,lion,lion,lion,lion,lion,lion,lion,lion,lion
+CIFAR-100,2654,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree,maple tree
+CIFAR-100,3189,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,9769,raccoon,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,8987,crab,turtle,turtle,turtle,turtle,turtle,turtle,turtle,turtle
+CIFAR-100,3366,flatfish,sea,sea,sea,sea,sea,sea,sea,sea
+CIFAR-100,1722,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin,dolphin
+CIFAR-100,2115,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip,tulip
+CIFAR-100,8021,plate,plate,plate,plate,plate,plate,plate,plate,plate
+CIFAR-100,5753,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish,aquarium fish
+CIFAR-100,3592,orange,orange,orange,orange,orange,orange,orange,orange,orange
+CIFAR-100,4010,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,5134,cloud,rocket,rocket,rocket,rocket,rocket,rocket,rocket,rocket
+CIFAR-100,5734,house,house,house,house,house,house,house,house,house
+CIFAR-100,9453,fox,fox,fox,fox,fox,fox,fox,fox,fox
+CIFAR-100,4446,seal,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,5568,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,3107,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,4570,cup,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,8818,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,3827,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo,kangaroo
+CIFAR-100,3191,flatfish,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,4040,table,table,table,table,table,table,table,table,table
+CIFAR-100,5504,seal,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,1985,bus,bus,bus,bus,bus,bus,bus,bus,bus
+CIFAR-100,7398,turtle,tank,tank,tank,tank,tank,tank,tank,tank
+CIFAR-100,2706,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,5411,cup,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,5742,sunflower,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,9673,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor,tractor
+CIFAR-100,4917,boy,boy,boy,boy,boy,boy,boy,boy,boy
+CIFAR-100,4200,castle,castle,castle,castle,castle,castle,castle,castle,castle
+CIFAR-100,2331,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur,dinosaur
+CIFAR-100,1456,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy,poppy
+CIFAR-100,2079,butterfly,skunk,skunk,skunk,skunk,skunk,skunk,skunk,skunk
+CIFAR-100,8656,bowl,cup,cup,cup,cup,cup,cup,cup,cup
+CIFAR-100,2604,pear,pear,pear,pear,pear,pear,pear,pear,pear
+CIFAR-100,5868,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,4233,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid,orchid
+CIFAR-100,6214,bottle,can,can,can,can,can,can,can,can
+CIFAR-100,2421,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck,pickup truck
+CIFAR-100,6364,chair,chair,chair,chair,chair,chair,chair,chair,chair
+CIFAR-100,4861,snake,snake,snake,snake,snake,snake,snake,snake,snake
+CIFAR-100,3384,bee,bee,bee,bee,bee,bee,bee,bee,bee
+CIFAR-100,2973,television,television,television,television,television,television,television,television,television
+CIFAR-100,2106,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower,lawn mower
+CIFAR-100,587,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge,bridge
+CIFAR-100,1287,girl,telephone,telephone,telephone,telephone,telephone,telephone,telephone,telephone
+CIFAR-100,6610,raccoon,otter,otter,otter,otter,otter,otter,otter,otter
+CIFAR-100,349,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl,bowl
+CIFAR-100,6367,willow tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree,oak tree
+CIFAR-100,4785,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower,sunflower
+CIFAR-100,3524,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp,lamp
+CIFAR-100,4564,cockroach,beetle,beetle,beetle,beetle,beetle,beetle,beetle,beetle
+CIFAR-100,7834,plain,plain,plain,plain,plain,plain,plain,plain,plain
+CIFAR-100,3249,trout,trout,trout,trout,trout,trout,trout,trout,trout
+CIFAR-100,3346,leopard,wolf,wolf,wolf,wolf,wolf,wolf,wolf,wolf
+CIFAR-100,2565,can,can,can,can,can,can,can,can,can
+MNIST,1727,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,3202,7 - seven,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,9945,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,6179,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,982,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,7991,9 - nine,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,7957,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,9580,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,5227,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2527,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,6538,6 - six,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,7598,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,7538,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,7451,5 - five,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,1858,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,9892,8 - eight,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,4502,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,3292,7 - seven,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,7544,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,8812,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,3713,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,7224,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine
+MNIST,9803,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,9885,0 - zero,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero
+MNIST,3911,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,9383,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,9817,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,6351,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,2419,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,3658,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,9923,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,5641,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,7790,1 - one,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,859,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,2936,4 - four,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,1172,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,7479,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,8001,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine
+MNIST,7622,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,6343,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,1483,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,8879,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,2894,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,7371,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,8518,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,2372,7 - seven,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,8669,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,7942,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,8260,0 - zero,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,4138,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,6764,6 - six,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,3846,6 - six,0 - zero,8 - eight,0 - zero,8 - eight,0 - zero,8 - eight,0 - zero,8 - eight
+MNIST,7155,5 - five,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,4423,7 - seven,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,5472,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,4229,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,815,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,3758,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,1607,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,9014,6 - six,5 - five,6 - six,5 - five,6 - six,5 - five,6 - six,5 - five,6 - six
+MNIST,3020,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,6021,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,4553,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,5362,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,2441,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,7959,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,8199,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,63,3 - three,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,724,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,9865,0 - zero,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,8710,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,3102,5 - five,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,9086,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,8009,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,2017,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,8741,5 - five,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,2813,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,4955,7 - seven,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,6121,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,3796,2 - two,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,1869,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,2532,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,5226,8 - eight,2 - two,8 - eight,2 - two,8 - eight,2 - two,8 - eight,2 - two,8 - eight
+MNIST,8269,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,361,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,1933,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,3284,8 - eight,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2497,9 - nine,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,8902,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,8697,6 - six,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,904,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,143,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,5356,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,654,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,7285,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,8457,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine
+MNIST,5643,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2741,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,4969,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2252,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,8300,8 - eight,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,1396,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,9963,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,9974,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,7611,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,1583,8 - eight,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,9529,6 - six,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,1137,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,1451,2 - two,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,2851,7 - seven,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,9853,5 - five,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,7405,1 - one,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,7878,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,1193,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2347,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,4975,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine,8 - eight,9 - nine
+MNIST,976,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,5308,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,3626,8 - eight,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,3093,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,8310,2 - two,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,1494,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven,7 - seven
+MNIST,604,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,7846,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,8840,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,9941,5 - five,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,2133,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,2919,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,6333,5 - five,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,3563,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,7707,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,3182,6 - six,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,5159,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,5980,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,962,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,8663,9 - nine,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,1211,1 - one,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,7412,2 - two,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,765,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,7782,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,586,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero,0 - zero
+MNIST,357,1 - one,2 - two,1 - one,2 - two,1 - one,2 - two,1 - one,2 - two,1 - one
+MNIST,7344,1 - one,2 - two,1 - one,2 - two,1 - one,2 - two,1 - one,2 - two,1 - one
+MNIST,519,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,6084,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,6938,1 - one,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero
+MNIST,5156,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,2885,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one,1 - one
+MNIST,9925,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three,3 - three
+MNIST,7842,5 - five,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six,6 - six
+MNIST,2060,0 - zero,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero,2 - two,0 - zero
+MNIST,5274,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,6518,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five,5 - five
+MNIST,6076,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,7583,5 - five,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four,4 - four
+MNIST,8602,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,6056,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight,8 - eight
+MNIST,8183,8 - eight,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,5119,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two,2 - two
+MNIST,4604,0 - zero,4 - four,2 - two,4 - four,2 - two,4 - four,2 - two,4 - four,2 - two

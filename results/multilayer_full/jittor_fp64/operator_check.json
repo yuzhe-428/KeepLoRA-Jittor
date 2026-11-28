@@ -1,0 +1,79 @@
+{
+  "seed": 41,
+  "precision": "float64",
+  "cases": [
+    {
+      "batch": [],
+      "transpose_a": false,
+      "transpose_b": false,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [],
+      "transpose_a": false,
+      "transpose_b": true,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [],
+      "transpose_a": true,
+      "transpose_b": false,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [],
+      "transpose_a": true,
+      "transpose_b": true,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [
+        2
+      ],
+      "transpose_a": false,
+      "transpose_b": false,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [
+        2
+      ],
+      "transpose_a": false,
+      "transpose_b": true,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [
+        2
+      ],
+      "transpose_a": true,
+      "transpose_b": false,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    },
+    {
+      "batch": [
+        2
+      ],
+      "transpose_a": true,
+      "transpose_b": true,
+      "forward_max_abs": 0.0,
+      "grad_a_max_abs": 0.0,
+      "grad_b_max_abs": 0.0
+    }
+  ],
+  "maximum_error": 0.0
+}

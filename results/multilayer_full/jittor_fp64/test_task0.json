@@ -1,0 +1,17 @@
+{
+  "stage_evaluation": [
+    {
+      "correct": 285,
+      "n": 400,
+      "accuracy": 0.7125,
+      "loss": 1.0427156591252082
+    },
+    {
+      "correct": 26,
+      "n": 40,
+      "accuracy": 0.65,
+      "loss": 1.4526500943883975
+    }
+  ],
+  "reload_max_abs": 4.263256414560601e-14
+}

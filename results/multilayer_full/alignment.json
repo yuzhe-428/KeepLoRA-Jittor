@@ -1,0 +1,225 @@
+{
+  "passed": true,
+  "logit_tolerance": 0.005,
+  "loss_tolerance": 0.0005,
+  "dataset_widths": [
+    100,
+    10
+  ],
+  "stages": {
+    "initial_logits": [
+      {
+        "n": 400,
+        "torch_correct": 263,
+        "jittor_correct": 263,
+        "agree": 400,
+        "max_abs": 1.810012753011847e-06
+      },
+      {
+        "n": 40,
+        "torch_correct": 24,
+        "jittor_correct": 24,
+        "agree": 40,
+        "max_abs": 9.61058209014709e-07
+      }
+    ],
+    "task0_logits": [
+      {
+        "n": 400,
+        "torch_correct": 285,
+        "jittor_correct": 285,
+        "agree": 400,
+        "max_abs": 0.00043978992831839037
+      },
+      {
+        "n": 40,
+        "torch_correct": 26,
+        "jittor_correct": 26,
+        "agree": 40,
+        "max_abs": 4.538990900826434e-05
+      }
+    ],
+    "task1_logits": [
+      {
+        "n": 400,
+        "torch_correct": 285,
+        "jittor_correct": 285,
+        "agree": 400,
+        "max_abs": 0.00032140997137730665
+      },
+      {
+        "n": 40,
+        "torch_correct": 34,
+        "jittor_correct": 34,
+        "agree": 40,
+        "max_abs": 0.00012772127606552885
+      }
+    ],
+    "reload": [
+      {
+        "n": 400,
+        "torch_correct": 285,
+        "jittor_correct": 285,
+        "agree": 400,
+        "max_abs": 0.00032140997137730665
+      },
+      {
+        "n": 40,
+        "torch_correct": 34,
+        "jittor_correct": 34,
+        "agree": 40,
+        "max_abs": 0.00012772127605842343
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "framework": "torch",
+      "domain": 0,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.02443878583423599,
+      "largest": 0.04914761571827399
+    },
+    {
+      "framework": "jittor",
+      "domain": 0,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.024438780776091483,
+      "largest": 0.04914760845247918
+    },
+    {
+      "framework": "torch",
+      "domain": 1,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.007924185706602617,
+      "largest": 0.014979909891057451
+    },
+    {
+      "framework": "jittor",
+      "domain": 1,
+      "projections": 96,
+      "updated": 96,
+      "smallest": 0.007924182851985309,
+      "largest": 0.014979890762411841
+    }
+  ],
+  "losses": [
+    {
+      "task": 0,
+      "steps": 100,
+      "max_abs": 2.544914370528062e-05
+    },
+    {
+      "task": 1,
+      "steps": 10,
+      "max_abs": 1.7283733535489176e-06
+    }
+  ],
+  "subspace_ranks": [
+    {
+      "task": 0,
+      "stage": "rank_before",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 0,
+      "stage": "rank_after",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 1,
+      "stage": "rank_before",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    },
+    {
+      "task": 1,
+      "stage": "rank_after",
+      "equal": 96,
+      "total": 96,
+      "max_difference": 0
+    }
+  ],
+  "reload_max_abs": {
+    "torch": 0,
+    "jittor": 6.394884621840902e-14
+  },
+  "transitions": {
+    "torch": {
+      "task0_logits": [
+        {
+          "n": 400,
+          "kept_correct": 244,
+          "corrected": 41,
+          "lost": 19,
+          "wrong_to_different_wrong": 38
+        },
+        {
+          "n": 40,
+          "kept_correct": 23,
+          "corrected": 3,
+          "lost": 1,
+          "wrong_to_different_wrong": 6
+        }
+      ],
+      "task1_logits": [
+        {
+          "n": 400,
+          "kept_correct": 285,
+          "corrected": 0,
+          "lost": 0,
+          "wrong_to_different_wrong": 2
+        },
+        {
+          "n": 40,
+          "kept_correct": 26,
+          "corrected": 8,
+          "lost": 0,
+          "wrong_to_different_wrong": 2
+        }
+      ]
+    },
+    "jittor": {
+      "task0_logits": [
+        {
+          "n": 400,
+          "kept_correct": 244,
+          "corrected": 41,
+          "lost": 19,
+          "wrong_to_different_wrong": 38
+        },
+        {
+          "n": 40,
+          "kept_correct": 23,
+          "corrected": 3,
+          "lost": 1,
+          "wrong_to_different_wrong": 6
+        }
+      ],
+      "task1_logits": [
+        {
+          "n": 400,
+          "kept_correct": 285,
+          "corrected": 0,
+          "lost": 0,
+          "wrong_to_different_wrong": 2
+        },
+        {
+          "n": 40,
+          "kept_correct": 26,
+          "corrected": 8,
+          "lost": 0,
+          "wrong_to_different_wrong": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "torch": "torch_fp64",
+  "jittor": "jittor_fp64",
+  "precision": "float64"
+}

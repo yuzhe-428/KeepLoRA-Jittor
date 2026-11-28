@@ -1,0 +1,146 @@
+{
+  "task0.vis.7.k": {
+    "before": 286,
+    "online_added": 296,
+    "total_jittor": 1.0821737051010132,
+    "total_frobenius64": 1.082445579480825,
+    "total_svd": 1.082445502281189,
+    "counts": {
+      "jittor_reduction": {
+        "added": 296,
+        "fraction_before": 0.9899871092561128,
+        "fraction_after": 0.9901083422558995
+      },
+      "frobenius64": {
+        "added": 296,
+        "fraction_before": 0.9899896241617235,
+        "fraction_after": 0.9901108267118071
+      },
+      "svd_energy": {
+        "added": 296,
+        "fraction_before": 0.989989623447787,
+        "fraction_after": 0.9901108260065147
+      }
+    }
+  },
+  "task0.vis.9.k": {
+    "before": 310,
+    "online_added": 278,
+    "total_jittor": 1.5783579349517822,
+    "total_frobenius64": 1.5787953328729507,
+    "total_svd": 1.578795313835144,
+    "counts": {
+      "jittor_reduction": {
+        "added": 278,
+        "fraction_before": 0.9899434756498294,
+        "fraction_after": 0.9900690173046319
+      },
+      "frobenius64": {
+        "added": 278,
+        "fraction_before": 0.9899462617632372,
+        "fraction_after": 0.9900717686373067
+      },
+      "svd_energy": {
+        "added": 278,
+        "fraction_before": 0.9899462616420047,
+        "fraction_after": 0.9900717685175877
+      }
+    }
+  },
+  "task0.vis.10.k": {
+    "before": 328,
+    "online_added": 262,
+    "total_jittor": 2.001154899597168,
+    "total_frobenius64": 2.0016074757070252,
+    "total_svd": 2.0016071796417236,
+    "counts": {
+      "jittor_reduction": {
+        "added": 262,
+        "fraction_before": 0.9899839857668277,
+        "fraction_after": 0.990108839245141
+      },
+      "frobenius64": {
+        "added": 262,
+        "fraction_before": 0.9899862504509943,
+        "fraction_after": 0.9901110756991465
+      },
+      "svd_energy": {
+        "added": 262,
+        "fraction_before": 0.9899862489698227,
+        "fraction_after": 0.9901110742364382
+      }
+    }
+  },
+  "task1.vis.7.k": {
+    "before": 582,
+    "online_added": 46,
+    "total_jittor": 1.3813186883926392,
+    "total_frobenius64": 1.381645724495124,
+    "total_svd": 1.381645679473877,
+    "counts": {
+      "jittor_reduction": {
+        "added": 46,
+        "fraction_before": 0.9899995883961502,
+        "fraction_after": 0.9902270338385225
+      },
+      "frobenius64": {
+        "added": 45,
+        "fraction_before": 0.9897715809314617,
+        "fraction_after": 0.9900019554976265
+      },
+      "svd_energy": {
+        "added": 45,
+        "fraction_before": 0.9897715805981663,
+        "fraction_after": 0.9900019551718379
+      }
+    }
+  },
+  "task1.vis.9.k": {
+    "before": 588,
+    "online_added": 54,
+    "total_jittor": 1.9891037940979004,
+    "total_frobenius64": 1.9898036120604787,
+    "total_svd": 1.989803671836853,
+    "counts": {
+      "jittor_reduction": {
+        "added": 54,
+        "fraction_before": 0.9899984903606253,
+        "fraction_after": 0.990216560647266
+      },
+      "frobenius64": {
+        "added": 53,
+        "fraction_before": 0.9897765187625528,
+        "fraction_after": 0.9900020079118329
+      },
+      "svd_energy": {
+        "added": 53,
+        "fraction_before": 0.9897765190696799,
+        "fraction_after": 0.990002008212186
+      }
+    }
+  },
+  "task1.vis.10.k": {
+    "before": 590,
+    "online_added": 63,
+    "total_jittor": 2.273973226547241,
+    "total_frobenius64": 2.274827524813829,
+    "total_svd": 2.274827480316162,
+    "counts": {
+      "jittor_reduction": {
+        "added": 63,
+        "fraction_before": 0.9899999223237895,
+        "fraction_after": 0.9902043123603698
+      },
+      "frobenius64": {
+        "added": 62,
+        "fraction_before": 0.9897935052514052,
+        "fraction_after": 0.9900036777948885
+      },
+      "svd_energy": {
+        "added": 62,
+        "fraction_before": 0.989793505051757,
+        "fraction_after": 0.9900036775993515
+      }
+    }
+  }
+}

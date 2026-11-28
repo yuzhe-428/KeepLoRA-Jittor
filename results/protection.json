@@ -1,0 +1,20 @@
+[
+  {
+    "domain": 0,
+    "protected_rank": 363,
+    "raw_gradient_protected_energy_fraction": 0.4981137350817427,
+    "residual_gradient_protected_energy_fraction": 5.401200761436477e-14,
+    "merged_update_protected_energy_fraction": 4.20471870149279e-10,
+    "merged_update_frobenius_norm": 0.016482766744549782,
+    "initial_compensation_max_abs": 3.725290298461914e-09
+  },
+  {
+    "domain": 1,
+    "protected_rank": 387,
+    "raw_gradient_protected_energy_fraction": 0.5871853903409456,
+    "residual_gradient_protected_energy_fraction": 7.247318033741123e-14,
+    "merged_update_protected_energy_fraction": 4.5203741460116746e-10,
+    "merged_update_frobenius_norm": 0.01628582106818724,
+    "initial_compensation_max_abs": 3.725290298461914e-09
+  }
+]

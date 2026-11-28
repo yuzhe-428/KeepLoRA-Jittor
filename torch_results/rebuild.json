@@ -1,0 +1,11 @@
+{
+  "bundled_upstream_commit": "a17f9c24a4d31593a3792d0db447f5782cdc27e3",
+  "bitwise_identical_arrays": {
+    "inputs.npz": 9,
+    "fixture.npz": 23,
+    "checkpoint.npz": 1,
+    "evidence.npz": 19
+  },
+  "samples_json_identical": true,
+  "test_json_identical": true
+}
