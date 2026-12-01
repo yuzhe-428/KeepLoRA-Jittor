@@ -1,0 +1,50 @@
+{
+  "source": "7f9cd9fe7b3c3a3584f045d0c2f9d409a2d1e26d6515c8be4490a02186ac48b7",
+  "hashes": {
+    "native_initial": "bb8721da1e2e1af1b529c575bc61dd919c82bb4b4405caecff8464d8a53483a9",
+    "torch_final": "1d13f2b2f4cac22289e1769a106d14c85ceba28cd30224adeaf441193760c4f1",
+    "torch_test": "653a4497b1d4cdafc731a97d80a1e97881327e492bebfb76c55e4bbb0defe4f2",
+    "native_test": "4360a889b61d254ed37920bed34e044fd58a6f1c9c1edee33bb81ca77a6ab798",
+    "base": "5768135eab47cc5edb74edbc2a8eacc2b76f0d3d8738dc5291678535a22e886b",
+    "code": "7ea4eff070f0e6981055fd39161326a91fa2cd0f23330957a245b540b60b3d10"
+  },
+  "n": 3333,
+  "comparison": {
+    "torch_same_B": {
+      "agree": 3333,
+      "max_abs": 0.00014019012451171875,
+      "mean_abs": 1.6858512026374228e-05,
+      "differing_rows": []
+    },
+    "native_original_B": {
+      "agree": 3311,
+      "max_abs": 2.2836716175079346,
+      "mean_abs": 0.06036216393113136,
+      "differing_rows": [
+        201,
+        268,
+        278,
+        346,
+        489,
+        989,
+        1002,
+        1017,
+        1049,
+        1247,
+        1330,
+        1562,
+        1583,
+        1798,
+        1857,
+        1915,
+        2197,
+        2491,
+        2805,
+        2806,
+        2823,
+        2865
+      ]
+    },
+    "correct": 1916
+  }
+}

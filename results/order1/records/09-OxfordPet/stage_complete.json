@@ -1,0 +1,8 @@
+{
+  "domain": "OxfordPet",
+  "previous": "MNIST",
+  "steps": 580,
+  "manifest_sha256": "614de7b3c87a83df16a4d70b98ce65ec153acd1b3dc3ad6aed518653e316c493",
+  "boundary_sha256": "f5260ba64f811db3ca3c24f807a2001aa16cf3b19656930d8be4b616a7469da5",
+  "test_sha256": "2eba911acf35260da659cdaf7f230f1bc4b9a469d380103c8932332d5b1c6382"
+}

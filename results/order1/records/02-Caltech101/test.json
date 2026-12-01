@@ -1,0 +1,9 @@
+{
+  "task": "Caltech101",
+  "training_step": 1090,
+  "n": 1736,
+  "correct": 1682,
+  "accuracy_percent": 96.88940092165899,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 4.00543212890625e-05
+}

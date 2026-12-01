@@ -1,0 +1,9 @@
+{
+  "task": "SUN397",
+  "training_step": 6800,
+  "n": 21751,
+  "correct": 17824,
+  "accuracy_percent": 81.94565767091169,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 2.6702880859375e-05
+}

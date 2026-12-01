@@ -1,0 +1,9 @@
+{
+  "task": "DTD",
+  "training_step": 300,
+  "n": 1880,
+  "correct": 1389,
+  "accuracy_percent": 73.88297872340425,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 3.0517578125e-05
+}

@@ -1,0 +1,12 @@
+stage,trained_through,correct,total,accuracy_percent,correct_to_wrong_vs_previous,wrong_to_correct_vs_previous,net_vs_previous
+1,Aircraft,1924,3333,57.725773,0,0,0
+2,Caltech101,1926,3333,57.785779,67,69,2
+3,CIFAR100,1874,3333,56.225623,158,106,-52
+4,DTD,1867,3333,56.015602,38,31,-7
+5,EuroSAT,1855,3333,55.655566,42,30,-12
+6,Flowers,1848,3333,55.445545,26,19,-7
+7,Food,1834,3333,55.025503,141,127,-14
+8,MNIST,1804,3333,54.125413,102,72,-30
+9,OxfordPet,1801,3333,54.035404,35,32,-3
+10,StanfordCars,1826,3333,54.785479,62,87,25
+11,SUN397,1784,3333,53.525353,163,121,-42

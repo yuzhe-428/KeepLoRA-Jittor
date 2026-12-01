@@ -1,0 +1,9 @@
+{
+  "task": "StanfordCars",
+  "training_step": 1280,
+  "n": 8041,
+  "correct": 6802,
+  "accuracy_percent": 84.59146872279567,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 5.6743621826171875e-05
+}

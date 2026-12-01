@@ -4,7 +4,7 @@
 
 本实验使用 OpenAI 的 ViT-B/16 权重 `ViT-B-16.pt`，共 350,837,078 字节，SHA-256 为 `5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f`。[CLIP 权重清单](https://github.com/openai/CLIP/blob/main/clip/clip.py) · [对应权重](https://openaipublic.azureedge.net/clip/models/5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f/ViT-B-16.pt)
 
-`upstream/MTIL` 收录 KeepLoRA v1 的五个原始文件。图文编码用 `clip/model.py`，文本分词用 `clip/simple_tokenizer.py` 和词表 `clip/bpe_simple_vocab_16e6.txt.gz`。PyTorch 对照直接调用 `model/peft_modules.py` 的低秩适配器和 `model/prin_subspace.py` 的保护子空间更新。上游提交为 `a17f9c24a4d31593a3792d0db447f5782cdc27e3`。许可文件在 `upstream/LICENSE.KeepLoRA` 和 `upstream/LICENSE.CLIP`。[固定版本源码](https://github.com/MaolinLuo/KeepLoRA/tree/a17f9c24a4d31593a3792d0db447f5782cdc27e3/MTIL)
+`upstream/MTIL` 收录 KeepLoRA v1 的图文模型、适配器、分词器和数据加载代码。图文编码用 `clip/model.py`，文本分词用 `clip/simple_tokenizer.py` 和词表 `clip/bpe_simple_vocab_16e6.txt.gz`。十一域划分沿用同版本的 `MTIL_datasets/collections.py`。PyTorch 对照直接调用 `model/peft_modules.py` 的低秩适配器和 `model/prin_subspace.py` 的保护子空间更新。上游提交为 `a17f9c24a4d31593a3792d0db447f5782cdc27e3`。许可文件在 `upstream/LICENSE.KeepLoRA` 和 `upstream/LICENSE.CLIP`。[固定版本源码](https://github.com/MaolinLuo/KeepLoRA/tree/a17f9c24a4d31593a3792d0db447f5782cdc27e3/MTIL)
 
 ## 原始数据文件
 

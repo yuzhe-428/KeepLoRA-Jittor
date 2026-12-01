@@ -1,0 +1,8 @@
+{
+  "domain": "EuroSAT",
+  "previous": "DTD",
+  "steps": 3380,
+  "manifest_sha256": "b0cff4f4bf0679889770db6a1e1529ca4846e070ac092fd8359f9d4bef5ec7ca",
+  "boundary_sha256": "bf463bf416bf7bb7dcfdd974b31567569dbabc3413f127184771d2ea3f612e53",
+  "test_sha256": "1196148d3375f08a98353a0e6e514739da12be2c205d353dcb7d9de762a544f3"
+}

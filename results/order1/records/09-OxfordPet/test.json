@@ -1,0 +1,9 @@
+{
+  "task": "OxfordPet",
+  "training_step": 580,
+  "n": 3669,
+  "correct": 3477,
+  "accuracy_percent": 94.76696647587899,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 3.24249267578125e-05
+}

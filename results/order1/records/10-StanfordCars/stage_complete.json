@@ -1,0 +1,8 @@
+{
+  "domain": "StanfordCars",
+  "previous": "OxfordPet",
+  "steps": 1280,
+  "manifest_sha256": "db5ddd9119538721fd741aac2776ac2a5a62ddd8100f6e15690fb8651a9e4a80",
+  "boundary_sha256": "796bf8c6f0090cc7e55abb84b23f2f14bcc17ca080d1301d87798e4f3e898078",
+  "test_sha256": "558bea7549595f5379181f49b225101fd1bf70e09f967c8f7f9ac2096af0b10a"
+}

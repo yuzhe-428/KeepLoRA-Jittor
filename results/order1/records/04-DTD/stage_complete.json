@@ -1,0 +1,8 @@
+{
+  "domain": "DTD",
+  "previous": "CIFAR100",
+  "steps": 300,
+  "manifest_sha256": "e3ea862ad2769487ecd6d1389b7ce79a814cde59482c542c07df1fccdc121b0f",
+  "boundary_sha256": "9432cccad82b275487f8add562a476c5f2dd5fe5669df883d1a06e0c947758d9",
+  "test_sha256": "d140d649ca9944970c8a0b25bf4379b70459cb2255074f18c0a7512db8aa4803"
+}

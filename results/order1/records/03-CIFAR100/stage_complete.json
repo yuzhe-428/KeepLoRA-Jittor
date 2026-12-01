@@ -1,0 +1,8 @@
+{
+  "domain": "CIFAR100",
+  "previous": "Caltech101",
+  "steps": 7820,
+  "manifest_sha256": "54e0d051d7cddbd66fa045a12be1c2fcc48a8a75f6f3c52fe1c470e1446cc757",
+  "boundary_sha256": "3a12f000e8a9774a94dc3f38ace9043eb0d2277912d423b1e2adfbfc41720c78",
+  "test_sha256": "0c2e81f0d16e357e4634d50345f48836074ec7404a099ea7879239181899a9c2"
+}

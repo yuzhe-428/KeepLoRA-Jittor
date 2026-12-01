@@ -1,0 +1,9 @@
+{
+  "task": "CIFAR100",
+  "training_step": 7820,
+  "n": 10000,
+  "correct": 8756,
+  "accuracy_percent": 87.56,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 4.673004150390625e-05
+}

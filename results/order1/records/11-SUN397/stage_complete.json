@@ -1,0 +1,8 @@
+{
+  "domain": "SUN397",
+  "previous": "StanfordCars",
+  "steps": 6800,
+  "manifest_sha256": "d9523f954f0df5ac9f4e5d3efe5b5fc903b4f852f900184e1b49e2c1f95a2f89",
+  "boundary_sha256": "20e9a7131569726416e6ad193779227058266e86dc42364915ee23b6b5a38871",
+  "test_sha256": "49945bed71b70c695fb1601789f53f6bbdedcd1ab1f644615538a434f9164cd0"
+}

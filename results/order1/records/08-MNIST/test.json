@@ -1,0 +1,9 @@
+{
+  "task": "MNIST",
+  "training_step": 9380,
+  "n": 10000,
+  "correct": 9953,
+  "accuracy_percent": 99.53,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 3.4332275390625e-05
+}

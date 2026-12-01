@@ -1,0 +1,49 @@
+{
+  "images": 3333,
+  "weights": {
+    "base": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "init": "bb8721da1e2e1af1b529c575bc61dd919c82bb4b4405caecff8464d8a53483a9",
+    "train": "f1dc76aa7637909b41f5257973961d08cd5894378ad08b3945ce28611b06b91b",
+    "merged": "fdb92c0780fd0703f1af0909adb66a8b325b727aa3fb2265f2148d21b3f3acdc",
+    "code": "a497c3948d2e2017fd8ce4760f55735fcbbaec303a50a2741820c9656fefde47"
+  },
+  "comparisons": {
+    "native_adapters": {
+      "torch_with_native_weights_vs_jittor": {
+        "agreement": 3333,
+        "max_abs": 0.0001888275146484375,
+        "mean_abs": 1.6804375263745897e-05,
+        "max_abs_row_p50": 5.054473876953125e-05
+      },
+      "torch_with_native_weights_vs_independent_torch": {
+        "agreement": 3311,
+        "max_abs": 2.283747673034668,
+        "mean_abs": 0.060362398624420166,
+        "max_abs_row_p50": 0.1720447540283203
+      },
+      "correct": 1924,
+      "flipped_rows": 22,
+      "flipped_rows_match_jittor": 22,
+      "flipped_rows_match_independent_torch": 0
+    },
+    "native_merged": {
+      "torch_with_native_weights_vs_jittor": {
+        "agreement": 3333,
+        "max_abs": 0.0002346038818359375,
+        "mean_abs": 1.533405520603992e-05,
+        "max_abs_row_p50": 4.482269287109375e-05
+      },
+      "torch_with_native_weights_vs_independent_torch": {
+        "agreement": 3311,
+        "max_abs": 2.2837414741516113,
+        "mean_abs": 0.06036274880170822,
+        "max_abs_row_p50": 0.17204856872558594
+      },
+      "correct": 1924,
+      "flipped_rows": 22,
+      "flipped_rows_match_jittor": 22,
+      "flipped_rows_match_independent_torch": 0
+    }
+  },
+  "complete": true
+}

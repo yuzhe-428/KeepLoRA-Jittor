@@ -1,0 +1,8 @@
+{
+  "domain": "Food",
+  "previous": "Flowers",
+  "steps": 11840,
+  "manifest_sha256": "47a5fa8b7bc3e999a1721d90381d126884dce904edef4bf0d114f9800d739191",
+  "boundary_sha256": "ad15576b8dbba2eb7706d5cece5f35ff6f87b63d3093fa924b8b9616f32ec574",
+  "test_sha256": "2e58fa4f72071cb9412bbeb6f2a7db85c588157819abdbe85e41e945172c906d"
+}

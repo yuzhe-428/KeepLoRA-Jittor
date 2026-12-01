@@ -1,0 +1,9 @@
+{
+  "task": "Flowers",
+  "training_step": 160,
+  "n": 6149,
+  "correct": 5722,
+  "accuracy_percent": 93.05578142787445,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 3.62396240234375e-05
+}

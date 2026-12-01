@@ -1,0 +1,8 @@
+{
+  "domain": "Caltech101",
+  "previous": "Aircraft",
+  "steps": 1090,
+  "manifest_sha256": "50026e3c65dfdbe334ce261cdbcbdc7185a213c7e73184838266ba3b7513920e",
+  "boundary_sha256": "713cec8618cd71c252728105cbb0fd0f80055f02a7b14a78b7c6ce4e44de5f99",
+  "test_sha256": "e16209b3e0d465a3303a3c8f2e03d1dec5b8a68974c4526aec86ed25f28cac45"
+}

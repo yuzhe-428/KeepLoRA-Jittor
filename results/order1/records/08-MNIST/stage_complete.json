@@ -1,0 +1,8 @@
+{
+  "domain": "MNIST",
+  "previous": "Food",
+  "steps": 9380,
+  "manifest_sha256": "32672ce8ffabe58d91cb38f0225e0720fbe2d5885e10819eca7a33155e392628",
+  "boundary_sha256": "1048f7fec0fb11b565794c32383a4d6d115a94cbbd3150e7e061a434be4a0ccd",
+  "test_sha256": "7a775490809850209062c5672796e657672c5e950ce416f7420ef6bcd11c1127"
+}

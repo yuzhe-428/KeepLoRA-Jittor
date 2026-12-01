@@ -1,0 +1,8 @@
+{
+  "domain": "Flowers",
+  "previous": "EuroSAT",
+  "steps": 160,
+  "manifest_sha256": "f4848aa08c61e4dd810de272c45f23cfef84d6e3b00f48f088d2b5edccb768c6",
+  "boundary_sha256": "081393b2348eb79b79fd533314141396d21c14e4e5ca68493dc0060a7c835f8c",
+  "test_sha256": "4e3265025007e4890dca137c58bd65ca74bd650e49bbd961988385164d21ce85"
+}

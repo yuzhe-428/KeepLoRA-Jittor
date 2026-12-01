@@ -1,0 +1,9 @@
+{
+  "task": "EuroSAT",
+  "training_step": 3380,
+  "n": 5400,
+  "correct": 5319,
+  "accuracy_percent": 98.5,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 3.24249267578125e-05
+}

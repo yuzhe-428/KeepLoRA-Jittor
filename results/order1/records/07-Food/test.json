@@ -1,0 +1,9 @@
+{
+  "task": "Food",
+  "training_step": 11840,
+  "n": 25250,
+  "correct": 23175,
+  "accuracy_percent": 91.78217821782178,
+  "reload_rows": 8,
+  "reload_max_abs_logit": 4.9591064453125e-05
+}
